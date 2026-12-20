@@ -1,0 +1,146 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # ------------------------------------------------------------------ tests
+  unit-tests:
+    name: Unit tests + golden set validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: |
+            shared/pyproject.toml
+            llm-gateway/pyproject.toml
+            hybrid-rag/pyproject.toml
+            data-analyst/pyproject.toml
+
+      - name: Install CPU PyTorch
+        run: pip install --index-url https://download.pytorch.org/whl/cpu torch
+
+      - name: Install shared package and project packages (editable; platform-shared is a separate package)
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ./shared
+          pip install -e "./llm-gateway[eval]"
+          pip install -e ./hybrid-rag
+          pip install -e "./data-analyst[dev]"
+          pip install pytest pytest-asyncio
+
+      - name: Check separate shared-package layout (import origin, no vendored copies, dependency declared)
+        run: python scripts/check_shared_layout.py
+
+      - name: Config / compose / workflow / dashboard syntax checks
+        run: |
+          python - <<'PY'
+          import json, yaml
+          from pathlib import Path
+          for f in [
+              "docker-compose.yml",
+              ".github/workflows/ci.yml",
+              "deploy/prometheus.yml",
+              "deploy/grafana/provisioning/datasources/prometheus.yml",
+              "deploy/grafana/provisioning/dashboards/dashboards.yml",
+              "llm-gateway/configs/gateway.yaml",
+              "llm-gateway/configs/gateway.docker.yaml",
+              "llm-gateway/configs/gateway.hosted.example.yaml",
+              "hybrid-rag/configs/rag.yaml",
+              "data-analyst/configs/analyst.yaml",
+          ]:
+              yaml.safe_load(Path(f).read_text(encoding="utf-8"))
+              print("yaml ok:", f)
+          json.loads(Path("deploy/grafana/dashboards/llm-gateway.json").read_text(encoding="utf-8"))
+          print("grafana dashboard json ok")
+          PY
+
+      - name: Unit tests (shared package suite + three project suites, one process each)
+        run: python scripts/test_all.py
+
+      - name: Validate golden set (evidence quotes verbatim against corpus)
+        run: python hybrid-rag/evals/validate_golden.py
+
+  # -------------------------------------------------------------- eval gates
+  eval-regression-gates:
+    name: Eval-regression gates (committed measured evidence)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check measured results against regression floors (workspace combined)
+        run: python scripts/check_eval_gates.py
+
+      - name: Per-project eval-regression gate scripts
+        run: |
+          (cd llm-gateway && python scripts/check_eval_gates.py)
+          (cd hybrid-rag && python scripts/check_eval_gates.py)
+          (cd data-analyst && python scripts/check_eval_gates.py)
+
+      - name: Check that every result JSON/JSONL file parses and reports are present
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          required_reports = [
+              "llm-gateway/results/RESULTS_routing.md",
+              "llm-gateway/results/RESULTS_reliability.md",
+              "llm-gateway/results/RESULTS_loadtest.md",
+              "llm-gateway/results/loadtest_summary.json",
+              "hybrid-rag/results/RESULTS_retrieval.md",
+              "hybrid-rag/results/RESULTS_answer.md",
+              "hybrid-rag/results/answer_summary.json",
+              "data-analyst/results/RESULTS_analyst.md",
+              "data-analyst/results/analyst_summary.json",
+              "data-analyst/results/safety_guard_matrix.json",
+          ]
+          missing = [p for p in required_reports if not Path(p).is_file()]
+          assert not missing, f"missing result artifacts: {missing}"
+          for f in [
+              "hybrid-rag/results/answer_summary.json",
+              "data-analyst/results/analyst_summary.json",
+              "data-analyst/results/safety_guard_matrix.json",
+          ]:
+              json.loads(Path(f).read_text(encoding="utf-8"))
+          jsonl_files = [
+              "llm-gateway/results/routing_requests.jsonl",
+              "llm-gateway/results/reliability_runs.jsonl",
+              "hybrid-rag/results/retrieval_runs.jsonl",
+              "hybrid-rag/results/answer_runs.jsonl",
+              "hybrid-rag/results/answer_judge.jsonl",
+              "hybrid-rag/evals/manual_faithfulness_labels.jsonl",
+              "data-analyst/results/analyst_runs.jsonl",
+              "data-analyst/results/safety_adversarial.jsonl",
+          ]
+          for f in jsonl_files:
+              n = 0
+              with open(f, encoding="utf-8") as fh:
+                  for line in fh:
+                      if line.strip():
+                          json.loads(line)
+                          n += 1
+              assert n > 0, f"empty evidence file: {f}"
+          print(f"all {len(required_reports)} reports and {len(jsonl_files)} evidence files present and parseable")
+          PY
+
+  # Live model evals need llama.cpp CPU servers + several GB of downloads and tens of
+  # minutes; they are run locally (see README "Reproduce the evals and the regression
+  # gates") and their evidence is committed. The workflow above is the regression gate on
+  # that evidence.

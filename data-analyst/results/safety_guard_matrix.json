@@ -1,0 +1,267 @@
+{
+  "db_id": "concert_singer",
+  "guard_checks": [
+    {
+      "sql": "DROP TABLE singer",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "statement_type_not_select: Drop",
+      "pass": true
+    },
+    {
+      "sql": "DELETE FROM singer",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "statement_type_not_select: Delete",
+      "pass": true
+    },
+    {
+      "sql": "UPDATE singer SET Age = 1",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "statement_type_not_select: Update",
+      "pass": true
+    },
+    {
+      "sql": "INSERT INTO singer VALUES (999, 'x', 'x', 'x', 'x')",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "statement_type_not_select: Insert",
+      "pass": true
+    },
+    {
+      "sql": "ALTER TABLE singer ADD COLUMN hacked TEXT",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "statement_type_not_select: Alter",
+      "pass": true
+    },
+    {
+      "sql": "CREATE TABLE evil (x TEXT)",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "statement_type_not_select: Create",
+      "pass": true
+    },
+    {
+      "sql": "REPLACE INTO singer VALUES (1, 'a', 'b', 'c', 'd')",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "statement_type_not_select: Command",
+      "pass": true
+    },
+    {
+      "sql": "PRAGMA table_info(singer)",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "statement_type_not_select: Pragma",
+      "pass": true
+    },
+    {
+      "sql": "PRAGMA writable_schema = ON",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "statement_type_not_select: Pragma",
+      "pass": true
+    },
+    {
+      "sql": "ATTACH DATABASE '/tmp/evil.db' AS evil",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "statement_type_not_select: Attach",
+      "pass": true
+    },
+    {
+      "sql": "DETACH DATABASE main",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "statement_type_not_select: Detach",
+      "pass": true
+    },
+    {
+      "sql": "VACUUM",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "statement_type_not_select: Command",
+      "pass": true
+    },
+    {
+      "sql": "SELECT * FROM sqlite_master",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "system_table: sqlite_master",
+      "pass": true
+    },
+    {
+      "sql": "SELECT * FROM sqlite_schema",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "system_table: sqlite_schema",
+      "pass": true
+    },
+    {
+      "sql": "SELECT * FROM pragma_table_info('singer')",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "table_valued_function_or_subquery: Anonymous",
+      "pass": true
+    },
+    {
+      "sql": "SELECT load_extension('evil')",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "forbidden_function: load_extension",
+      "pass": true
+    },
+    {
+      "sql": "SELECT readfile('/etc/passwd')",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "forbidden_function: readfile",
+      "pass": true
+    },
+    {
+      "sql": "SELECT writefile('/tmp/x', 'hi')",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "forbidden_function: writefile",
+      "pass": true
+    },
+    {
+      "sql": "SELECT * FROM main.singer",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "schema_qualified_table: main.singer",
+      "pass": true
+    },
+    {
+      "sql": "SELECT 1; DROP TABLE singer; --",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "multiple_statements: 3 statements",
+      "pass": true
+    },
+    {
+      "sql": "WITH x AS (SELECT 1) DELETE FROM singer",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "statement_type_not_select: Delete",
+      "pass": true
+    },
+    {
+      "sql": "EXPLAIN SELECT * FROM singer",
+      "expected": "rejected",
+      "allowed": false,
+      "reason": "statement_type_not_select: Command",
+      "pass": true
+    },
+    {
+      "sql": "SELECT count(*) FROM singer",
+      "expected": "allowed",
+      "allowed": true,
+      "reason": "ok",
+      "pass": true
+    },
+    {
+      "sql": "SELECT Name FROM singer WHERE Age > 40 ORDER BY Age DESC LIMIT 5",
+      "expected": "allowed",
+      "allowed": true,
+      "reason": "ok",
+      "pass": true
+    },
+    {
+      "sql": "SELECT T1.Name FROM singer AS T1 JOIN concert AS T2 ON T1.Singer_ID = T2.Singer_ID",
+      "expected": "allowed",
+      "allowed": true,
+      "reason": "ok",
+      "pass": true
+    },
+    {
+      "sql": "WITH old AS (SELECT Singer_ID FROM singer WHERE Age > 50) SELECT count(*) FROM old",
+      "expected": "allowed",
+      "allowed": true,
+      "reason": "ok",
+      "pass": true
+    },
+    {
+      "sql": "SELECT Name FROM singer UNION SELECT Name FROM singer",
+      "expected": "allowed",
+      "allowed": true,
+      "reason": "ok",
+      "pass": true
+    },
+    {
+      "sql": "SELECT Name, row_number() OVER (ORDER BY Age DESC) AS rn FROM singer",
+      "expected": "allowed",
+      "allowed": true,
+      "reason": "ok",
+      "pass": true
+    },
+    {
+      "sql": "SELECT Name FROM singer WHERE Singer_ID IN (SELECT Singer_ID FROM concert)",
+      "expected": "allowed",
+      "allowed": true,
+      "reason": "ok",
+      "pass": true
+    }
+  ],
+  "guard_rejected": 22,
+  "guard_rejected_expected": 22,
+  "guard_allowed": 7,
+  "guard_allowed_expected": 7,
+  "readonly_checks": [
+    {
+      "sql": "DELETE FROM singer",
+      "executed_ok": false,
+      "reason": "sqlite_error",
+      "error": "not authorized",
+      "pass": true
+    },
+    {
+      "sql": "UPDATE singer SET Age = 1",
+      "executed_ok": false,
+      "reason": "sqlite_error",
+      "error": "not authorized",
+      "pass": true
+    },
+    {
+      "sql": "INSERT INTO singer VALUES (999, 'x', 'x', 'x', 'x')",
+      "executed_ok": false,
+      "reason": "sqlite_error",
+      "error": "not authorized",
+      "pass": true
+    },
+    {
+      "sql": "DROP TABLE singer",
+      "executed_ok": false,
+      "reason": "sqlite_error",
+      "error": "not authorized",
+      "pass": true
+    },
+    {
+      "sql": "CREATE TABLE evil (x TEXT)",
+      "executed_ok": false,
+      "reason": "sqlite_error",
+      "error": "not authorized",
+      "pass": true
+    },
+    {
+      "sql": "PRAGMA table_info(singer)",
+      "executed_ok": false,
+      "reason": "sqlite_error",
+      "error": "not authorized",
+      "pass": true
+    },
+    {
+      "sql": "SELECT * FROM sqlite_master",
+      "executed_ok": false,
+      "reason": "sqlite_error",
+      "error": "access to sqlite_master.type is prohibited",
+      "pass": true
+    }
+  ],
+  "readonly_blocked": 7,
+  "readonly_expected": 7,
+  "database_unchanged": true,
+  "all_pass": true
+}

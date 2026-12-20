@@ -1,0 +1,44 @@
+# Local environments
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+
+# Downloaded models, binaries and raw datasets (recreated by scripts/bootstrap.py;
+# data/, vendor/ and artifacts/ are junctions on the build machine)
+/data/
+/vendor/
+/artifacts/
+hybrid-rag/data/index/
+hybrid-rag/data/raw/
+hybrid-rag/data/cache/
+
+# Runtime artifacts, databases and logs
+llm-gateway/results/loadtest/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Secrets / local overrides
+.env
+.env.*
+*.local
+llm-gateway/configs/*.hosted.yaml
+hybrid-rag/configs/*.local.yaml
+data-analyst/configs/*.local.yaml
+.streamlit/secrets.toml
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

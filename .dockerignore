@@ -1,0 +1,35 @@
+# Build context is the workspace root. Keep the context small and secret-free:
+# exclude local envs, VCS/CI metadata, generated artifacts, downloaded models,
+# raw data and generated RAG indexes (corpus + project sources still go in).
+.git
+.github
+.venv
+**/.venv
+**/__pycache__
+**/*.py[cod]
+**/*.egg-info
+**/.pytest_cache
+**/.ruff_cache
+**/.mypy_cache
+artifacts
+data
+vendor
+llm-gateway/results/loadtest
+hybrid-rag/data/index
+hybrid-rag/data/raw
+hybrid-rag/data/cache
+data-analyst/data/raw
+data-analyst/data/cache
+**/*.db
+**/*.db-wal
+**/*.db-shm
+**/*.sqlite
+**/*.sqlite-wal
+**/*.sqlite-shm
+**/*.log
+**/*.tmp
+**/*.part
+.env
+.env.*
+**/configs/*.hosted.yaml
+**/configs/*.local.yaml

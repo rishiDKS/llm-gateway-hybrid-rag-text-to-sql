@@ -1,0 +1,37 @@
+# Data analyst agent configuration. All paths are relative to the data-analyst/
+# project folder unless absolute. Environment variables can override the service
+# URLs and the Spider data directory (see analyst/config.py).
+
+gateway:
+  base_url: http://127.0.0.1:8001/v1
+  api_key: sk-local-dev
+  timeout_s: 180.0
+
+rag:
+  base_url: http://127.0.0.1:8002
+  timeout_s: 120.0
+  schema_collection: spider_schema
+  examples_collection: spider_examples
+  schema_mode: hybrid            # 166 short schema docs: BM25+dense RRF, no rerank needed
+  schema_top_k: 1
+  examples_mode: hybrid_rerank   # 7000 train Q/SQL pairs: rerank a small candidate set
+  examples_top_k: 3
+  examples_candidate_k: 30
+  examples_rerank_k: 10
+
+model:
+  name: coder                   # explicit gateway provider: Qwen2.5-Coder-3B-Instruct
+  temperature: 0.0
+  max_tokens: 400
+  self_correct_max_retries: 2   # initial attempt + up to 2 corrections (3 total)
+
+safety:
+  max_rows: 500                 # output row cap (truncation flagged, not an error)
+  timeout_s: 3.0                # per-query wall clock budget enforced by SQLite progress handler
+  max_sql_chars: 4000
+
+data:
+  spider_dir: ../data/raw/spider   # shared raw data; falls back to ./data/raw/spider
+  eval_subset: data/eval_subset.jsonl
+  sample_size: 150
+  sample_seed: 20261219

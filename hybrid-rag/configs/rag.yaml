@@ -1,0 +1,35 @@
+# hybrid-rag configuration. Paths are relative to the hybrid-rag/ project folder.
+host: 127.0.0.1
+port: 8002
+
+corpus_dir: data/corpus          # fetched by scripts/fetch_corpus.py
+index_dir: data/index            # built by `python -m rag.cli build-index`
+default_collection: k8s_docs
+k8s_docs_collection: k8s_docs          # structure-aware chunks
+k8s_fixed_collection: k8s_docs_fixed   # fixed-window chunks (chunking ablation)
+
+embedding_model: BAAI/bge-small-en-v1.5
+reranker_model: cross-encoder/ms-marco-MiniLM-L-6-v2
+query_instruction: "Represent this sentence for searching relevant passages: "
+
+rrf_k: 60
+top_k: 5
+candidate_k: 30
+rerank_k: 20
+
+chunking:
+  structure:
+    target_tokens: 380
+    max_tokens: 480
+    overlap_tokens: 60
+  fixed:
+    window_tokens: 320
+    overlap_tokens: 64
+
+gateway:
+  base_url: http://127.0.0.1:8001/v1
+  api_key: sk-local-dev
+  rewrite_model: cheap     # explicit provider alias on the gateway
+  answer_model: strong
+  judge_model: strong
+  timeout_s: 180

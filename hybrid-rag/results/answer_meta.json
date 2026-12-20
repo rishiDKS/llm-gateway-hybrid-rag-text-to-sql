@@ -1,0 +1,11 @@
+{
+  "collection": "k8s_docs",
+  "mode": "hybrid_rerank",
+  "top_k": 4,
+  "answer_model": "strong",
+  "judge_model": "strong",
+  "max_tokens": 180,
+  "golden_path": "evals\\golden_set.jsonl",
+  "repair_rerun": 25,
+  "iteration_note": "v2 targeted repair, not a clean end-to-end re-run: 25 rows from the v1 run that were answered without a valid [S#] citation were regenerated with the strengthened prompt + one-shot citation-repair retry; the other 95 rows keep their v1 outputs. All 120 rows were freshly judged under the v2 judge prompt/rubric (strong, max_tokens=220, JSON mode); answer refusals are scored by rule (zero judge cost). v1 artifacts are archived under results/archive/."
+}

@@ -1,0 +1,34 @@
+{
+  "n": 150,
+  "seed": 20261219,
+  "source": "validation.parquet",
+  "db_counts": {
+    "battle_death": 4,
+    "car_1": 12,
+    "concert_singer": 7,
+    "course_teach": 5,
+    "cre_Doc_Template_Mgt": 11,
+    "dog_kennels": 11,
+    "employee_hire_evaluation": 6,
+    "flight_2": 10,
+    "museum_visit": 4,
+    "network_1": 8,
+    "orchestra": 6,
+    "pets_1": 6,
+    "poker_player": 6,
+    "real_estate_properties": 2,
+    "singer": 5,
+    "student_transcripts_tracking": 10,
+    "tvshow": 9,
+    "voter_1": 4,
+    "world_1": 15,
+    "wta_1": 9
+  },
+  "complexity_counts": {
+    "complex": 50,
+    "medium": 49,
+    "simple": 51
+  },
+  "order_sensitive": 30,
+  "unique_dbs": 20
+}

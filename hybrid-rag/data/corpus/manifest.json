@@ -1,0 +1,1363 @@
+{
+  "repo": "kubernetes/website",
+  "commit": "11d429727d28a840af686364573c5fee0f3f3b9c",
+  "source_prefix": "content/en/docs/concepts/",
+  "license": "Kubernetes documentation content is licensed under CC BY 4.0 (https://github.com/kubernetes/website/blob/main/LICENSE). Fetched from kubernetes/website at commit 11d429727d28a840af686364573c5fee0f3f3b9c.",
+  "fetched_at": "2026-12-18T16:55:42Z",
+  "num_docs": 169,
+  "total_bytes": 2299297,
+  "docs": [
+    {
+      "doc_id": "architecture__cgroups",
+      "rel_path": "architecture/cgroups.md",
+      "repo_path": "content/en/docs/concepts/architecture/cgroups.md",
+      "bytes": 6946,
+      "sha256": "0a00ef71bb7d6a72f1d5e91c51b201fcc4be292ba2296c4553df7c335b2fad04",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/architecture/cgroups.md"
+    },
+    {
+      "doc_id": "architecture__cloud-controller",
+      "rel_path": "architecture/cloud-controller.md",
+      "repo_path": "content/en/docs/concepts/architecture/cloud-controller.md",
+      "bytes": 8469,
+      "sha256": "0bf3bdbb26f2696f5f2391a05d2ced1f3d018e8e1f0f943a0a35cae0d625fdcb",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/architecture/cloud-controller.md"
+    },
+    {
+      "doc_id": "architecture__control-plane-node-communication",
+      "rel_path": "architecture/control-plane-node-communication.md",
+      "repo_path": "content/en/docs/concepts/architecture/control-plane-node-communication.md",
+      "bytes": 7068,
+      "sha256": "7f648da2a79973d7fe0599048d13fabfa9d1d8754d14e3cf89ea238aab3ca9da",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/architecture/control-plane-node-communication.md"
+    },
+    {
+      "doc_id": "architecture__controller",
+      "rel_path": "architecture/controller.md",
+      "repo_path": "content/en/docs/concepts/architecture/controller.md",
+      "bytes": 7288,
+      "sha256": "dc74e2d9f6debb9e903bed3041b132534ed757fff0fd54677f502c80a987f323",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/architecture/controller.md"
+    },
+    {
+      "doc_id": "architecture__garbage-collection",
+      "rel_path": "architecture/garbage-collection.md",
+      "repo_path": "content/en/docs/concepts/architecture/garbage-collection.md",
+      "bytes": 10754,
+      "sha256": "8bbf0bf5a5bfa78cada224327e05ae9b3e118291478b1dfc66362de2ac434e6c",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/architecture/garbage-collection.md"
+    },
+    {
+      "doc_id": "architecture__leases",
+      "rel_path": "architecture/leases.md",
+      "repo_path": "content/en/docs/concepts/architecture/leases.md",
+      "bytes": 6891,
+      "sha256": "47896169831b90faab55ebf2e7dab29c72d252bb5237c106311afb04c8dedd32",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/architecture/leases.md"
+    },
+    {
+      "doc_id": "architecture__mixed-version-proxy",
+      "rel_path": "architecture/mixed-version-proxy.md",
+      "repo_path": "content/en/docs/concepts/architecture/mixed-version-proxy.md",
+      "bytes": 7111,
+      "sha256": "2f845826605d57975070ff49a29069b2e66cb4cd985d593d986af19d1b36befd",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/architecture/mixed-version-proxy.md"
+    },
+    {
+      "doc_id": "architecture__nodes",
+      "rel_path": "architecture/nodes.md",
+      "repo_path": "content/en/docs/concepts/architecture/nodes.md",
+      "bytes": 14892,
+      "sha256": "736cdb8a99621f803441d96b1549a10ee16b6227fe7bad974a782964b1f9f7c8",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/architecture/nodes.md"
+    },
+    {
+      "doc_id": "architecture__self-healing",
+      "rel_path": "architecture/self-healing.md",
+      "repo_path": "content/en/docs/concepts/architecture/self-healing.md",
+      "bytes": 2905,
+      "sha256": "ebbf5832b4bb55d727055f7e6da52d310f71d1a47b304b97c0ff3ac9f6662e2d",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/architecture/self-healing.md"
+    },
+    {
+      "doc_id": "cluster-administration__addons",
+      "rel_path": "cluster-administration/addons.md",
+      "repo_path": "content/en/docs/concepts/cluster-administration/addons.md",
+      "bytes": 7216,
+      "sha256": "e5d3d844c6252847bf5bdfc52d664c938c174afcd873988c85c4d7a206e54001",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/cluster-administration/addons.md"
+    },
+    {
+      "doc_id": "cluster-administration__admission-webhooks-good-practices",
+      "rel_path": "cluster-administration/admission-webhooks-good-practices.md",
+      "repo_path": "content/en/docs/concepts/cluster-administration/admission-webhooks-good-practices.md",
+      "bytes": 30597,
+      "sha256": "845cd4832e3a30a5673e2a1a98c35ec2d47798895603f81536771c4263acc7a7",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/cluster-administration/admission-webhooks-good-practices.md"
+    },
+    {
+      "doc_id": "cluster-administration__certificates",
+      "rel_path": "cluster-administration/certificates.md",
+      "repo_path": "content/en/docs/concepts/cluster-administration/certificates.md",
+      "bytes": 203,
+      "sha256": "26b890d417b8117495dab509d93d52dcaae0f4eda726c53417fe39ecd207c2ab",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/cluster-administration/certificates.md"
+    },
+    {
+      "doc_id": "cluster-administration__compatibility-version",
+      "rel_path": "cluster-administration/compatibility-version.md",
+      "repo_path": "content/en/docs/concepts/cluster-administration/compatibility-version.md",
+      "bytes": 1308,
+      "sha256": "8daed9825190932b27a7f08b83e4e5b0d81dec1a638043f2087d0cce3e4b3fa2",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/cluster-administration/compatibility-version.md"
+    },
+    {
+      "doc_id": "cluster-administration__coordinated-leader-election",
+      "rel_path": "cluster-administration/coordinated-leader-election.md",
+      "repo_path": "content/en/docs/concepts/cluster-administration/coordinated-leader-election.md",
+      "bytes": 5181,
+      "sha256": "fc6cc599d775a70e5fe9272cec4547b14c43e8378adb1a88ff6f594173c8c45e",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/cluster-administration/coordinated-leader-election.md"
+    },
+    {
+      "doc_id": "cluster-administration__dra",
+      "rel_path": "cluster-administration/dra.md",
+      "repo_path": "content/en/docs/concepts/cluster-administration/dra.md",
+      "bytes": 10542,
+      "sha256": "c0910d0f3dd7bcfc4dfed6fca378efd608648b0ef83d752840a1f3eeaab788c4",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/cluster-administration/dra.md"
+    },
+    {
+      "doc_id": "cluster-administration__flow-control",
+      "rel_path": "cluster-administration/flow-control.md",
+      "repo_path": "content/en/docs/concepts/cluster-administration/flow-control.md",
+      "bytes": 42566,
+      "sha256": "e7577bbfd75d6cb77cc5b3877534d5ee21ab05bffc31d01b6413958448ec6e39",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/cluster-administration/flow-control.md"
+    },
+    {
+      "doc_id": "cluster-administration__kube-state-metrics",
+      "rel_path": "cluster-administration/kube-state-metrics.md",
+      "repo_path": "content/en/docs/concepts/cluster-administration/kube-state-metrics.md",
+      "bytes": 2459,
+      "sha256": "30aab1e463477e02f3e300fcc00c9db3a1e6adb9665cb3626fbf14d14137ec2a",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/cluster-administration/kube-state-metrics.md"
+    },
+    {
+      "doc_id": "cluster-administration__logging",
+      "rel_path": "cluster-administration/logging.md",
+      "repo_path": "content/en/docs/concepts/cluster-administration/logging.md",
+      "bytes": 17339,
+      "sha256": "4bdb32d8092f2dc70cd951ce64a82386f6fb4561dc9637e73a1ec8aa4afaca5b",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/cluster-administration/logging.md"
+    },
+    {
+      "doc_id": "cluster-administration__networking",
+      "rel_path": "cluster-administration/networking.md",
+      "repo_path": "content/en/docs/concepts/cluster-administration/networking.md",
+      "bytes": 4493,
+      "sha256": "f6085aaac22294a4409875bfd2f09f2664bad82adc91b9fffa369ae5a7d25d93",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/cluster-administration/networking.md"
+    },
+    {
+      "doc_id": "cluster-administration__node-autoscaling",
+      "rel_path": "cluster-administration/node-autoscaling.md",
+      "repo_path": "content/en/docs/concepts/cluster-administration/node-autoscaling.md",
+      "bytes": 15346,
+      "sha256": "16045190b75cb13142b7fac8609599597f09f711aab7b48f7f6f6fb4c6cd9e3d",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/cluster-administration/node-autoscaling.md"
+    },
+    {
+      "doc_id": "cluster-administration__node-shutdown",
+      "rel_path": "cluster-administration/node-shutdown.md",
+      "repo_path": "content/en/docs/concepts/cluster-administration/node-shutdown.md",
+      "bytes": 15939,
+      "sha256": "33d1ff497343c38879dbc9a2acdb9a21a2c749358f919f26f6e4af1b0c86a797",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/cluster-administration/node-shutdown.md"
+    },
+    {
+      "doc_id": "cluster-administration__observability",
+      "rel_path": "cluster-administration/observability.md",
+      "repo_path": "content/en/docs/concepts/cluster-administration/observability.md",
+      "bytes": 11508,
+      "sha256": "d553e138441c14e2f7f39574d412bb00f712b8ad404889a0009b4c777169085d",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/cluster-administration/observability.md"
+    },
+    {
+      "doc_id": "cluster-administration__proxies",
+      "rel_path": "cluster-administration/proxies.md",
+      "repo_path": "content/en/docs/concepts/cluster-administration/proxies.md",
+      "bytes": 2516,
+      "sha256": "9a76acd452909da03a1e36306c038fdccd366a09f01fcbfccff561bc84c81a93",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/cluster-administration/proxies.md"
+    },
+    {
+      "doc_id": "cluster-administration__swap-memory-management",
+      "rel_path": "cluster-administration/swap-memory-management.md",
+      "repo_path": "content/en/docs/concepts/cluster-administration/swap-memory-management.md",
+      "bytes": 30798,
+      "sha256": "df8b436ff0d14b38f7b571f7a07c8e92b940796c82248188df18526ca7eac1f6",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/cluster-administration/swap-memory-management.md"
+    },
+    {
+      "doc_id": "cluster-administration__system-logs",
+      "rel_path": "cluster-administration/system-logs.md",
+      "repo_path": "content/en/docs/concepts/cluster-administration/system-logs.md",
+      "bytes": 14833,
+      "sha256": "8636940e405f1924fae684a8affba5b368686bd2e7722d0fd11797f1520f663f",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/cluster-administration/system-logs.md"
+    },
+    {
+      "doc_id": "cluster-administration__system-metrics",
+      "rel_path": "cluster-administration/system-metrics.md",
+      "repo_path": "content/en/docs/concepts/cluster-administration/system-metrics.md",
+      "bytes": 15077,
+      "sha256": "d4fb20ef69716f4ed45b09387af272b3e9091edb67ce744406bac40bdaf76479",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/cluster-administration/system-metrics.md"
+    },
+    {
+      "doc_id": "cluster-administration__system-traces",
+      "rel_path": "cluster-administration/system-traces.md",
+      "repo_path": "content/en/docs/concepts/cluster-administration/system-traces.md",
+      "bytes": 6219,
+      "sha256": "0d1634dc8972f859f82b8dd34542913974166adde1bc9edc323049ae37ddec01",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/cluster-administration/system-traces.md"
+    },
+    {
+      "doc_id": "cluster-administration__weighted-load-balancing",
+      "rel_path": "cluster-administration/weighted-load-balancing.md",
+      "repo_path": "content/en/docs/concepts/cluster-administration/weighted-load-balancing.md",
+      "bytes": 8811,
+      "sha256": "e109e3672dcd15d67ba62b877fded671bd6f3b33443d0087ca38615ed114ca5b",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/cluster-administration/weighted-load-balancing.md"
+    },
+    {
+      "doc_id": "configuration__configmap",
+      "rel_path": "configuration/configmap.md",
+      "repo_path": "content/en/docs/concepts/configuration/configmap.md",
+      "bytes": 12932,
+      "sha256": "2e3860f6aeb7d86e6d2dd8f32493dbc1d52ce1c54606cb08455107b297a63a2a",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/configuration/configmap.md"
+    },
+    {
+      "doc_id": "configuration__manage-resources-containers",
+      "rel_path": "configuration/manage-resources-containers.md",
+      "repo_path": "content/en/docs/concepts/configuration/manage-resources-containers.md",
+      "bytes": 37713,
+      "sha256": "3b08814314fcb3017f422617f86d803fc3c34f177025c80a011df4dbc4266a81",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/configuration/manage-resources-containers.md"
+    },
+    {
+      "doc_id": "configuration__organize-cluster-access-kubeconfig",
+      "rel_path": "configuration/organize-cluster-access-kubeconfig.md",
+      "repo_path": "content/en/docs/concepts/configuration/organize-cluster-access-kubeconfig.md",
+      "bytes": 6900,
+      "sha256": "3af1a97b48276ddd35a31bbf24962c78c5ae939754fe038f5eec20abc7c8b843",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/configuration/organize-cluster-access-kubeconfig.md"
+    },
+    {
+      "doc_id": "configuration__secret",
+      "rel_path": "configuration/secret.md",
+      "repo_path": "content/en/docs/concepts/configuration/secret.md",
+      "bytes": 32933,
+      "sha256": "bbec3d86b20eb8999e31c5abf311649fb648bace1e758730aaafd65a138253f9",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/configuration/secret.md"
+    },
+    {
+      "doc_id": "configuration__windows-resource-management",
+      "rel_path": "configuration/windows-resource-management.md",
+      "repo_path": "content/en/docs/concepts/configuration/windows-resource-management.md",
+      "bytes": 3821,
+      "sha256": "537b822a1cbfb18d31c08ba2bd5b8812463b186896ba4bd8edaff3b7ef18075e",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/configuration/windows-resource-management.md"
+    },
+    {
+      "doc_id": "containers__container-environment",
+      "rel_path": "containers/container-environment.md",
+      "repo_path": "content/en/docs/concepts/containers/container-environment.md",
+      "bytes": 2215,
+      "sha256": "ac9d704dffa9d90b802c6a26d2a3f4d33dadea7f4f6a72df990e24b12557d7f4",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/containers/container-environment.md"
+    },
+    {
+      "doc_id": "containers__container-lifecycle-hooks",
+      "rel_path": "containers/container-lifecycle-hooks.md",
+      "repo_path": "content/en/docs/concepts/containers/container-lifecycle-hooks.md",
+      "bytes": 7896,
+      "sha256": "9c9708fe47e5937ee2be7d4892b5cbc38f0fb46cb8cebf02f672dc5bbabdd4b4",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/containers/container-lifecycle-hooks.md"
+    },
+    {
+      "doc_id": "containers__cri",
+      "rel_path": "containers/cri.md",
+      "repo_path": "content/en/docs/concepts/containers/cri.md",
+      "bytes": 3172,
+      "sha256": "51da842b164e92c9b8726d670e2279313054abe29aa3a122107b44badb91dd82",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/containers/cri.md"
+    },
+    {
+      "doc_id": "containers__images",
+      "rel_path": "containers/images.md",
+      "repo_path": "content/en/docs/concepts/containers/images.md",
+      "bytes": 28900,
+      "sha256": "019267d271888ab7e9b505c748a5bd0b7f99029a2270fb08390f43f94d5ddf5e",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/containers/images.md"
+    },
+    {
+      "doc_id": "containers__runtime-class",
+      "rel_path": "containers/runtime-class.md",
+      "repo_path": "content/en/docs/concepts/containers/runtime-class.md",
+      "bytes": 7278,
+      "sha256": "335872d09f4274459fcf5c5458974ea460930769215c9ab56cddd296be9191c7",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/containers/runtime-class.md"
+    },
+    {
+      "doc_id": "extend-kubernetes__api-extension__apiserver-aggregation",
+      "rel_path": "extend-kubernetes/api-extension/apiserver-aggregation.md",
+      "repo_path": "content/en/docs/concepts/extend-kubernetes/api-extension/apiserver-aggregation.md",
+      "bytes": 2798,
+      "sha256": "e1d53d6a0ae67f6187e5a69d3662e6407c9a6d61d3e25cae52821688bac03a79",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/extend-kubernetes/api-extension/apiserver-aggregation.md"
+    },
+    {
+      "doc_id": "extend-kubernetes__api-extension__custom-resources",
+      "rel_path": "extend-kubernetes/api-extension/custom-resources.md",
+      "repo_path": "content/en/docs/concepts/extend-kubernetes/api-extension/custom-resources.md",
+      "bytes": 21761,
+      "sha256": "dcaf029d1a2a9646514bfe564ea29be439cdc0d1e002747bda9acd546c61fa13",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/extend-kubernetes/api-extension/custom-resources.md"
+    },
+    {
+      "doc_id": "extend-kubernetes__compute-storage-net__device-plugins",
+      "rel_path": "extend-kubernetes/compute-storage-net/device-plugins.md",
+      "repo_path": "content/en/docs/concepts/extend-kubernetes/compute-storage-net/device-plugins.md",
+      "bytes": 24103,
+      "sha256": "0dc4f607cd43b49b4fb457282b1209bcd1d2555c510bb997dc4243131a389ece",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/extend-kubernetes/compute-storage-net/device-plugins.md"
+    },
+    {
+      "doc_id": "extend-kubernetes__compute-storage-net__network-plugins",
+      "rel_path": "extend-kubernetes/compute-storage-net/network-plugins.md",
+      "repo_path": "content/en/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins.md",
+      "bytes": 5809,
+      "sha256": "9407931437553a408648c0a55be1b567f6a58c10ceabca3a08d096300ba7ecb1",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins.md"
+    },
+    {
+      "doc_id": "extend-kubernetes__operator",
+      "rel_path": "extend-kubernetes/operator.md",
+      "repo_path": "content/en/docs/concepts/extend-kubernetes/operator.md",
+      "bytes": 6709,
+      "sha256": "1ddb2aa884aa80a56ffacacaf9a4163541e18f2dc6095696d5219104c5bdce55",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/extend-kubernetes/operator.md"
+    },
+    {
+      "doc_id": "overview__components",
+      "rel_path": "overview/components.md",
+      "repo_path": "content/en/docs/concepts/overview/components.md",
+      "bytes": 3334,
+      "sha256": "18c5c61f4db074b6fc899b18047b4423e7a2404e43261868d2da6fadcf9688f0",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/overview/components.md"
+    },
+    {
+      "doc_id": "overview__kubectl",
+      "rel_path": "overview/kubectl.md",
+      "repo_path": "content/en/docs/concepts/overview/kubectl.md",
+      "bytes": 5462,
+      "sha256": "1d489c8032a9adec4050a3cba311188de3c8f8488460987425ced28cdc662085",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/overview/kubectl.md"
+    },
+    {
+      "doc_id": "overview__kubernetes-api",
+      "rel_path": "overview/kubernetes-api.md",
+      "repo_path": "content/en/docs/concepts/overview/kubernetes-api.md",
+      "bytes": 15435,
+      "sha256": "12051903c398c11b0e126fa41081e11aadcabf0503b0d018b6778099bbb8ce8c",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/overview/kubernetes-api.md"
+    },
+    {
+      "doc_id": "overview__working-with-objects__annotations",
+      "rel_path": "overview/working-with-objects/annotations.md",
+      "repo_path": "content/en/docs/concepts/overview/working-with-objects/annotations.md",
+      "bytes": 4457,
+      "sha256": "b835fbcd4881237276772d6b37f56e1d4607512a4ec15309db0cfb5fb87ce209",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/overview/working-with-objects/annotations.md"
+    },
+    {
+      "doc_id": "overview__working-with-objects__common-labels",
+      "rel_path": "overview/working-with-objects/common-labels.md",
+      "repo_path": "content/en/docs/concepts/overview/working-with-objects/common-labels.md",
+      "bytes": 5960,
+      "sha256": "9876c9a31f185fb33b9115b84412f6e6160ac948370f92ac4275e2f556c877c3",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/overview/working-with-objects/common-labels.md"
+    },
+    {
+      "doc_id": "overview__working-with-objects__field-selectors",
+      "rel_path": "overview/working-with-objects/field-selectors.md",
+      "repo_path": "content/en/docs/concepts/overview/working-with-objects/field-selectors.md",
+      "bytes": 6723,
+      "sha256": "a310c967821096a57e7df51437775aca97d20e056a2b3a96da2b54ffe829bfdf",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/overview/working-with-objects/field-selectors.md"
+    },
+    {
+      "doc_id": "overview__working-with-objects__finalizers",
+      "rel_path": "overview/working-with-objects/finalizers.md",
+      "repo_path": "content/en/docs/concepts/overview/working-with-objects/finalizers.md",
+      "bytes": 5165,
+      "sha256": "1ce812dc2b67333195fe1c337005dc191de7208bb11707638de44943a7723fc8",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/overview/working-with-objects/finalizers.md"
+    },
+    {
+      "doc_id": "overview__working-with-objects__labels",
+      "rel_path": "overview/working-with-objects/labels.md",
+      "repo_path": "content/en/docs/concepts/overview/working-with-objects/labels.md",
+      "bytes": 15513,
+      "sha256": "f1761665a0c702f80c256489e2778bfcb3055246a12c874fd86211183be838d4",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/overview/working-with-objects/labels.md"
+    },
+    {
+      "doc_id": "overview__working-with-objects__names",
+      "rel_path": "overview/working-with-objects/names.md",
+      "repo_path": "content/en/docs/concepts/overview/working-with-objects/names.md",
+      "bytes": 5110,
+      "sha256": "7219969224b4ba124fe5cce738c210f1942c4b65bf60b887f52601b24e0c18b0",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/overview/working-with-objects/names.md"
+    },
+    {
+      "doc_id": "overview__working-with-objects__namespaces",
+      "rel_path": "overview/working-with-objects/namespaces.md",
+      "repo_path": "content/en/docs/concepts/overview/working-with-objects/namespaces.md",
+      "bytes": 6420,
+      "sha256": "165c4da414c735795f7c274cf2fcd7822671a480bb205cdb35008e476c621143",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/overview/working-with-objects/namespaces.md"
+    },
+    {
+      "doc_id": "overview__working-with-objects__object-management",
+      "rel_path": "overview/working-with-objects/object-management.md",
+      "repo_path": "content/en/docs/concepts/overview/working-with-objects/object-management.md",
+      "bytes": 6948,
+      "sha256": "1d3b2319ede04247b2ffaac7eb0e1a6ca9f07a0a3fa75cf74fa4d072bba72f60",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/overview/working-with-objects/object-management.md"
+    },
+    {
+      "doc_id": "overview__working-with-objects__owners-dependents",
+      "rel_path": "overview/working-with-objects/owners-dependents.md",
+      "repo_path": "content/en/docs/concepts/overview/working-with-objects/owners-dependents.md",
+      "bytes": 5246,
+      "sha256": "cc473b45d4537dda3a2e5835af62c2099a4cc17010fa65c93adb284ef7395c6c",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/overview/working-with-objects/owners-dependents.md"
+    },
+    {
+      "doc_id": "overview__working-with-objects__storage-version",
+      "rel_path": "overview/working-with-objects/storage-version.md",
+      "repo_path": "content/en/docs/concepts/overview/working-with-objects/storage-version.md",
+      "bytes": 8951,
+      "sha256": "4a5e62038cacae59b274296b4b862f3410e69257dd920d0be38147c7227c893f",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/overview/working-with-objects/storage-version.md"
+    },
+    {
+      "doc_id": "policy__limit-range",
+      "rel_path": "policy/limit-range.md",
+      "repo_path": "content/en/docs/concepts/policy/limit-range.md",
+      "bytes": 7152,
+      "sha256": "b07c29d9efa541df26131ee9073502d93e7f9d215ae8841347da9fcb9a67ecf0",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/policy/limit-range.md"
+    },
+    {
+      "doc_id": "policy__pid-limiting",
+      "rel_path": "policy/pid-limiting.md",
+      "repo_path": "content/en/docs/concepts/policy/pid-limiting.md",
+      "bytes": 8408,
+      "sha256": "2a3b335fa8c92211c434e1eceedfd5adc1930c83261e612cdf98baadfbdaaf28",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/policy/pid-limiting.md"
+    },
+    {
+      "doc_id": "policy__resource-quotas",
+      "rel_path": "policy/resource-quotas.md",
+      "repo_path": "content/en/docs/concepts/policy/resource-quotas.md",
+      "bytes": 31073,
+      "sha256": "e088a4239588a75a4e5eaee531c2ee488926f372696996e8474f3b296c81c7ee",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/policy/resource-quotas.md"
+    },
+    {
+      "doc_id": "resource-management__dynamic-resource-allocation__capacity-sharing",
+      "rel_path": "resource-management/dynamic-resource-allocation/capacity-sharing.md",
+      "repo_path": "content/en/docs/concepts/resource-management/dynamic-resource-allocation/capacity-sharing.md",
+      "bytes": 19980,
+      "sha256": "305510ac53e75ac0eb90e96310e94657a486f519e068e2b6bf8ff2df1754eb71",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/resource-management/dynamic-resource-allocation/capacity-sharing.md"
+    },
+    {
+      "doc_id": "resource-management__dynamic-resource-allocation__device-taints",
+      "rel_path": "resource-management/dynamic-resource-allocation/device-taints.md",
+      "repo_path": "content/en/docs/concepts/resource-management/dynamic-resource-allocation/device-taints.md",
+      "bytes": 8314,
+      "sha256": "f4473a51324ac8b243fb3bbd5a6f820cfa96c8919b32878d89384e23f2cfd705",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/resource-management/dynamic-resource-allocation/device-taints.md"
+    },
+    {
+      "doc_id": "resource-management__dynamic-resource-allocation__dra-api",
+      "rel_path": "resource-management/dynamic-resource-allocation/dra-api.md",
+      "repo_path": "content/en/docs/concepts/resource-management/dynamic-resource-allocation/dra-api.md",
+      "bytes": 32575,
+      "sha256": "0445fe828b3bafcbcd36a29787dd1f89f0213433cdec2376ca40fc5ce0d8a531",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/resource-management/dynamic-resource-allocation/dra-api.md"
+    },
+    {
+      "doc_id": "resource-management__dynamic-resource-allocation__dra-features",
+      "rel_path": "resource-management/dynamic-resource-allocation/dra-features.md",
+      "repo_path": "content/en/docs/concepts/resource-management/dynamic-resource-allocation/dra-features.md",
+      "bytes": 17773,
+      "sha256": "f92f3273bae78f026c4521f1698c463fcf4205c545f6f12a856280dabfae8476",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/resource-management/dynamic-resource-allocation/dra-features.md"
+    },
+    {
+      "doc_id": "resource-management__dynamic-resource-allocation__dra-observability",
+      "rel_path": "resource-management/dynamic-resource-allocation/dra-observability.md",
+      "repo_path": "content/en/docs/concepts/resource-management/dynamic-resource-allocation/dra-observability.md",
+      "bytes": 26266,
+      "sha256": "861e099346914536d700199b2ee1abfa69ffc5f32bb8a590cddc3f0e619f7031",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/resource-management/dynamic-resource-allocation/dra-observability.md"
+    },
+    {
+      "doc_id": "resource-management__dynamic-resource-allocation__how-dra-works",
+      "rel_path": "resource-management/dynamic-resource-allocation/how-dra-works.md",
+      "repo_path": "content/en/docs/concepts/resource-management/dynamic-resource-allocation/how-dra-works.md",
+      "bytes": 17653,
+      "sha256": "ea74d7a7f77d12e5ace85c61648c81e13a2cc64a9fecc62bc492abfd6eabce08",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/resource-management/dynamic-resource-allocation/how-dra-works.md"
+    },
+    {
+      "doc_id": "resource-management__effective-pod-requests-limits",
+      "rel_path": "resource-management/effective-pod-requests-limits.md",
+      "repo_path": "content/en/docs/concepts/resource-management/effective-pod-requests-limits.md",
+      "bytes": 7457,
+      "sha256": "f99bdcb59c470fd9ba48e3b93ade4c15fbf15ca8e7cbb158ceac23971c9da905",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/resource-management/effective-pod-requests-limits.md"
+    },
+    {
+      "doc_id": "resource-management__pod-level-resource-managers",
+      "rel_path": "resource-management/pod-level-resource-managers.md",
+      "repo_path": "content/en/docs/concepts/resource-management/pod-level-resource-managers.md",
+      "bytes": 13186,
+      "sha256": "7aacaba185753146420c5720f9d2d282571fd507dd2fcb252ec150827f95559d",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/resource-management/pod-level-resource-managers.md"
+    },
+    {
+      "doc_id": "resource-management__resource-managers",
+      "rel_path": "resource-management/resource-managers.md",
+      "repo_path": "content/en/docs/concepts/resource-management/resource-managers.md",
+      "bytes": 16839,
+      "sha256": "91c31d258361017d7e608308e86caf075bd8d49720138fb7a2922a9c1b0dc412",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/resource-management/resource-managers.md"
+    },
+    {
+      "doc_id": "scheduling-eviction__api-eviction",
+      "rel_path": "scheduling-eviction/api-eviction.md",
+      "repo_path": "content/en/docs/concepts/scheduling-eviction/api-eviction.md",
+      "bytes": 5462,
+      "sha256": "03a6753a4be560915a98c7d422eee69b1243e8d9717f05d068b6965f608f87a5",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/scheduling-eviction/api-eviction.md"
+    },
+    {
+      "doc_id": "scheduling-eviction__assign-pod-node",
+      "rel_path": "scheduling-eviction/assign-pod-node.md",
+      "repo_path": "content/en/docs/concepts/scheduling-eviction/assign-pod-node.md",
+      "bytes": 32605,
+      "sha256": "c8a9ec85ae5aa20d7f5fc28e6e91e039f6e1f3e53346d426bfd7cc41ccb9c5b2",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/scheduling-eviction/assign-pod-node.md"
+    },
+    {
+      "doc_id": "scheduling-eviction__evictionrequest-api",
+      "rel_path": "scheduling-eviction/evictionrequest-api.md",
+      "repo_path": "content/en/docs/concepts/scheduling-eviction/evictionrequest-api.md",
+      "bytes": 26839,
+      "sha256": "63776eafbd21791590a4d6575a116fc123f76ff03ce0510c1754c1e4b3fddfe8",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/scheduling-eviction/evictionrequest-api.md"
+    },
+    {
+      "doc_id": "scheduling-eviction__gang-scheduling",
+      "rel_path": "scheduling-eviction/gang-scheduling.md",
+      "repo_path": "content/en/docs/concepts/scheduling-eviction/gang-scheduling.md",
+      "bytes": 7175,
+      "sha256": "2f88be00f6d8cca3527870cbbd59afefcbb9fd013b842218f8d6d09b8757354f",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/scheduling-eviction/gang-scheduling.md"
+    },
+    {
+      "doc_id": "scheduling-eviction__kube-scheduler",
+      "rel_path": "scheduling-eviction/kube-scheduler.md",
+      "repo_path": "content/en/docs/concepts/scheduling-eviction/kube-scheduler.md",
+      "bytes": 4917,
+      "sha256": "a3289ad80b90623b2aa9c37aeefb683699cca0cbe09ba694ceb47d4f13a560c3",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/scheduling-eviction/kube-scheduler.md"
+    },
+    {
+      "doc_id": "scheduling-eviction__node-declared-features",
+      "rel_path": "scheduling-eviction/node-declared-features.md",
+      "repo_path": "content/en/docs/concepts/scheduling-eviction/node-declared-features.md",
+      "bytes": 5702,
+      "sha256": "55dac3b1af872c4a45e97de3e832288e0ed4f9226be3d1243adc702028a7fad6",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/scheduling-eviction/node-declared-features.md"
+    },
+    {
+      "doc_id": "scheduling-eviction__node-pressure-eviction",
+      "rel_path": "scheduling-eviction/node-pressure-eviction.md",
+      "repo_path": "content/en/docs/concepts/scheduling-eviction/node-pressure-eviction.md",
+      "bytes": 29444,
+      "sha256": "84b31f63bd178f4623942bed062735b89eb94c61cfb37ddcde4715cdb253889d",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/scheduling-eviction/node-pressure-eviction.md"
+    },
+    {
+      "doc_id": "scheduling-eviction__pod-overhead",
+      "rel_path": "scheduling-eviction/pod-overhead.md",
+      "repo_path": "content/en/docs/concepts/scheduling-eviction/pod-overhead.md",
+      "bytes": 7732,
+      "sha256": "6759c24cf7b5d00debfe5c03c4665b99faf16c7d8a36fc90498769b9ac0499c8",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/scheduling-eviction/pod-overhead.md"
+    },
+    {
+      "doc_id": "scheduling-eviction__pod-priority-preemption",
+      "rel_path": "scheduling-eviction/pod-priority-preemption.md",
+      "repo_path": "content/en/docs/concepts/scheduling-eviction/pod-priority-preemption.md",
+      "bytes": 28967,
+      "sha256": "c6ef7bcee9a872ae286534ecdf5823dc133e797b78f023e4d8f5d599c033de29",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/scheduling-eviction/pod-priority-preemption.md"
+    },
+    {
+      "doc_id": "scheduling-eviction__pod-scheduling-readiness",
+      "rel_path": "scheduling-eviction/pod-scheduling-readiness.md",
+      "repo_path": "content/en/docs/concepts/scheduling-eviction/pod-scheduling-readiness.md",
+      "bytes": 5084,
+      "sha256": "6708ce688d841785ee3cff4354f52d8780eebd4b7f0b46119e5561872db4b7ed",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/scheduling-eviction/pod-scheduling-readiness.md"
+    },
+    {
+      "doc_id": "scheduling-eviction__podgroup-scheduling",
+      "rel_path": "scheduling-eviction/podgroup-scheduling.md",
+      "repo_path": "content/en/docs/concepts/scheduling-eviction/podgroup-scheduling.md",
+      "bytes": 21189,
+      "sha256": "559ba60690c4065ce47460c6715566d1350507b49de21e2267f5393e47699961",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/scheduling-eviction/podgroup-scheduling.md"
+    },
+    {
+      "doc_id": "scheduling-eviction__resource-bin-packing",
+      "rel_path": "scheduling-eviction/resource-bin-packing.md",
+      "repo_path": "content/en/docs/concepts/scheduling-eviction/resource-bin-packing.md",
+      "bytes": 8640,
+      "sha256": "062665d02a5e81f083bd95da37984f3735582f502e37aba6a0e02168130572d9",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/scheduling-eviction/resource-bin-packing.md"
+    },
+    {
+      "doc_id": "scheduling-eviction__running-multiple-schedulers",
+      "rel_path": "scheduling-eviction/running-multiple-schedulers.md",
+      "repo_path": "content/en/docs/concepts/scheduling-eviction/running-multiple-schedulers.md",
+      "bytes": 3167,
+      "sha256": "314464a0721981b9f2814d2609884fc6cee93f2fee4f5c5c40b1ccf5fd593612",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/scheduling-eviction/running-multiple-schedulers.md"
+    },
+    {
+      "doc_id": "scheduling-eviction__scheduler-perf-tuning",
+      "rel_path": "scheduling-eviction/scheduler-perf-tuning.md",
+      "repo_path": "content/en/docs/concepts/scheduling-eviction/scheduler-perf-tuning.md",
+      "bytes": 8792,
+      "sha256": "4d97a1446a58b92da884411953c1067296339c345e23977cd6a87742ba9d84a6",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/scheduling-eviction/scheduler-perf-tuning.md"
+    },
+    {
+      "doc_id": "scheduling-eviction__scheduling-framework",
+      "rel_path": "scheduling-eviction/scheduling-framework.md",
+      "repo_path": "content/en/docs/concepts/scheduling-eviction/scheduling-framework.md",
+      "bytes": 12855,
+      "sha256": "5522bc2f09dac940d84ce75a885a5a6ed5ff21bc9e9fb755720f102ed84b1242",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/scheduling-eviction/scheduling-framework.md"
+    },
+    {
+      "doc_id": "scheduling-eviction__taint-and-toleration",
+      "rel_path": "scheduling-eviction/taint-and-toleration.md",
+      "repo_path": "content/en/docs/concepts/scheduling-eviction/taint-and-toleration.md",
+      "bytes": 18885,
+      "sha256": "a6ab707ca9464bd810341660b9c664b3887f8bc2a7366c80299d1b92c2632586",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/scheduling-eviction/taint-and-toleration.md"
+    },
+    {
+      "doc_id": "scheduling-eviction__topology-aware-scheduling",
+      "rel_path": "scheduling-eviction/topology-aware-scheduling.md",
+      "repo_path": "content/en/docs/concepts/scheduling-eviction/topology-aware-scheduling.md",
+      "bytes": 8026,
+      "sha256": "b0397fe353e4016fafaaba794844fa9842140bc53d7837d361516be951b04aae",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/scheduling-eviction/topology-aware-scheduling.md"
+    },
+    {
+      "doc_id": "scheduling-eviction__topology-spread-constraints",
+      "rel_path": "scheduling-eviction/topology-spread-constraints.md",
+      "repo_path": "content/en/docs/concepts/scheduling-eviction/topology-spread-constraints.md",
+      "bytes": 29022,
+      "sha256": "4efffa8a1aa5651cc192886fdba74b4adedbb3d45c01d67cace78f0a7afa5dad",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/scheduling-eviction/topology-spread-constraints.md"
+    },
+    {
+      "doc_id": "scheduling-eviction__workload-aware-preemption",
+      "rel_path": "scheduling-eviction/workload-aware-preemption.md",
+      "repo_path": "content/en/docs/concepts/scheduling-eviction/workload-aware-preemption.md",
+      "bytes": 8562,
+      "sha256": "d98676b0f0824cbd3d6df880558007e92107594f8daff83b4d6c54dcedc5c154",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/scheduling-eviction/workload-aware-preemption.md"
+    },
+    {
+      "doc_id": "security__api-server-bypass-risks",
+      "rel_path": "security/api-server-bypass-risks.md",
+      "repo_path": "content/en/docs/concepts/security/api-server-bypass-risks.md",
+      "bytes": 8778,
+      "sha256": "3dde8a39c384b325ec9e9bfa43e02730edc813a98fdf0cb1b9b67863269b9e5c",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/security/api-server-bypass-risks.md"
+    },
+    {
+      "doc_id": "security__application-security-checklist",
+      "rel_path": "security/application-security-checklist.md",
+      "repo_path": "content/en/docs/concepts/security/application-security-checklist.md",
+      "bytes": 6567,
+      "sha256": "af1aaa832ff4efdf316f65879d1b34d503bfa130e641046422c9511489d7366b",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/security/application-security-checklist.md"
+    },
+    {
+      "doc_id": "security__cloud-native-security",
+      "rel_path": "security/cloud-native-security.md",
+      "repo_path": "content/en/docs/concepts/security/cloud-native-security.md",
+      "bytes": 11701,
+      "sha256": "7043c4bcdee32392f951603ecb779dfc5e04f5be56b3bf5d8bb8eb50853e1fff",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/security/cloud-native-security.md"
+    },
+    {
+      "doc_id": "security__controlling-access",
+      "rel_path": "security/controlling-access.md",
+      "repo_path": "content/en/docs/concepts/security/controlling-access.md",
+      "bytes": 8373,
+      "sha256": "bf6f6c5c64a1e47fcbba4aebecdc7d0d361d85db7d50c68366bd4ede99f6eed2",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/security/controlling-access.md"
+    },
+    {
+      "doc_id": "security__hardening-guide__authentication-mechanisms",
+      "rel_path": "security/hardening-guide/authentication-mechanisms.md",
+      "repo_path": "content/en/docs/concepts/security/hardening-guide/authentication-mechanisms.md",
+      "bytes": 9128,
+      "sha256": "faba8cc9fc8d4ec692d4cb7e1e88ed2875c1a4ad65037099762846f59920f17c",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/security/hardening-guide/authentication-mechanisms.md"
+    },
+    {
+      "doc_id": "security__hardening-guide__dynamic-resource-allocation",
+      "rel_path": "security/hardening-guide/dynamic-resource-allocation.md",
+      "repo_path": "content/en/docs/concepts/security/hardening-guide/dynamic-resource-allocation.md",
+      "bytes": 3945,
+      "sha256": "ecd3a1a4c5b15462b23dcf75829876b8f1ec53f08cde1365d98eb5826f335548",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/security/hardening-guide/dynamic-resource-allocation.md"
+    },
+    {
+      "doc_id": "security__hardening-guide__scheduler",
+      "rel_path": "security/hardening-guide/scheduler.md",
+      "repo_path": "content/en/docs/concepts/security/hardening-guide/scheduler.md",
+      "bytes": 6266,
+      "sha256": "b95553a92c5a0077986ebc0df465a53aa05e081c0288dbef8e1158d3ef6aa377",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/security/hardening-guide/scheduler.md"
+    },
+    {
+      "doc_id": "security__linux-kernel-security-constraints",
+      "rel_path": "security/linux-kernel-security-constraints.md",
+      "repo_path": "content/en/docs/concepts/security/linux-kernel-security-constraints.md",
+      "bytes": 18945,
+      "sha256": "f4444d2fb9f8c186c0d8f4cb192526807bf300ad9498fda7924fc7e198d65d91",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/security/linux-kernel-security-constraints.md"
+    },
+    {
+      "doc_id": "security__linux-security",
+      "rel_path": "security/linux-security.md",
+      "repo_path": "content/en/docs/concepts/security/linux-security.md",
+      "bytes": 1068,
+      "sha256": "baca407e9051a52feec761a8d042276fa1b6ec3aaf8a3897b67708f7b958564a",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/security/linux-security.md"
+    },
+    {
+      "doc_id": "security__multi-tenancy",
+      "rel_path": "security/multi-tenancy.md",
+      "repo_path": "content/en/docs/concepts/security/multi-tenancy.md",
+      "bytes": 29514,
+      "sha256": "4fa87adc3371db47420272e1219bd57742a9b5126c0d2b2b70b8738b3926c74d",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/security/multi-tenancy.md"
+    },
+    {
+      "doc_id": "security__pod-security-admission",
+      "rel_path": "security/pod-security-admission.md",
+      "repo_path": "content/en/docs/concepts/security/pod-security-admission.md",
+      "bytes": 7637,
+      "sha256": "8797794316084b9d6a26ccccf6b9a1b15e0ef9a244c04eab12379d95d2286cc4",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/security/pod-security-admission.md"
+    },
+    {
+      "doc_id": "security__pod-security-policy",
+      "rel_path": "security/pod-security-policy.md",
+      "repo_path": "content/en/docs/concepts/security/pod-security-policy.md",
+      "bytes": 1064,
+      "sha256": "dc3a62de40d3c99493f5af99867a686a8fd7f58aa2b33556c815ab6757e80a8b",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/security/pod-security-policy.md"
+    },
+    {
+      "doc_id": "security__pod-security-standards",
+      "rel_path": "security/pod-security-standards.md",
+      "repo_path": "content/en/docs/concepts/security/pod-security-standards.md",
+      "bytes": 26147,
+      "sha256": "067981715908f96254e9ba9506014bc4ab6901f29b9754fe284877ccb62bd422",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/security/pod-security-standards.md"
+    },
+    {
+      "doc_id": "security__rbac-good-practices",
+      "rel_path": "security/rbac-good-practices.md",
+      "repo_path": "content/en/docs/concepts/security/rbac-good-practices.md",
+      "bytes": 12407,
+      "sha256": "66a7beea269cf055a305172a472d074527c07de5051ab5eb1ac4f811df78f81b",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/security/rbac-good-practices.md"
+    },
+    {
+      "doc_id": "security__secrets-good-practices",
+      "rel_path": "security/secrets-good-practices.md",
+      "repo_path": "content/en/docs/concepts/security/secrets-good-practices.md",
+      "bytes": 5823,
+      "sha256": "b427c3bf7a9b59f1e39eeded3d9229f539b99c18a2e85a53182aef278f9178bb",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/security/secrets-good-practices.md"
+    },
+    {
+      "doc_id": "security__security-checklist",
+      "rel_path": "security/security-checklist.md",
+      "repo_path": "content/en/docs/concepts/security/security-checklist.md",
+      "bytes": 22992,
+      "sha256": "4b74af49b3ae24872698d14629b1fb5f5662b55e8e7cc69cabb2294d6931fe07",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/security/security-checklist.md"
+    },
+    {
+      "doc_id": "security__service-accounts",
+      "rel_path": "security/service-accounts.md",
+      "repo_path": "content/en/docs/concepts/security/service-accounts.md",
+      "bytes": 18258,
+      "sha256": "6cf544a6d9ffff27a22b202e7c516036604b0369f93e8a75267d800e531507c8",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/security/service-accounts.md"
+    },
+    {
+      "doc_id": "security__windows-security",
+      "rel_path": "security/windows-security.md",
+      "repo_path": "content/en/docs/concepts/security/windows-security.md",
+      "bytes": 2569,
+      "sha256": "bb3b84673bfd783b55b5dac241164350f7a32dee2affe9a3a28ef3241d6f88d6",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/security/windows-security.md"
+    },
+    {
+      "doc_id": "services-networking__cluster-ip-allocation",
+      "rel_path": "services-networking/cluster-ip-allocation.md",
+      "repo_path": "content/en/docs/concepts/services-networking/cluster-ip-allocation.md",
+      "bytes": 4694,
+      "sha256": "c35c197f3a367ea7d934a6801da9bcef8718449f2b6bccca4f1d99c2585aab82",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/services-networking/cluster-ip-allocation.md"
+    },
+    {
+      "doc_id": "services-networking__dns-pod-service",
+      "rel_path": "services-networking/dns-pod-service.md",
+      "repo_path": "content/en/docs/concepts/services-networking/dns-pod-service.md",
+      "bytes": 15166,
+      "sha256": "29dad6c4a41b72ee310938f10902761877eebe38f5bd548172413b2a4801a568",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/services-networking/dns-pod-service.md"
+    },
+    {
+      "doc_id": "services-networking__dual-stack",
+      "rel_path": "services-networking/dual-stack.md",
+      "repo_path": "content/en/docs/concepts/services-networking/dual-stack.md",
+      "bytes": 12568,
+      "sha256": "db2069b44faf45e1fe4233b3ffaf9c6426a04990f264d4342cb36f6548d9a527",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/services-networking/dual-stack.md"
+    },
+    {
+      "doc_id": "services-networking__endpoint-slices",
+      "rel_path": "services-networking/endpoint-slices.md",
+      "repo_path": "content/en/docs/concepts/services-networking/endpoint-slices.md",
+      "bytes": 9802,
+      "sha256": "3728dde021155cb37ae1da6a9a9e0c8d02bbe8568fceb24fe0b40bc6e16c9caf",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/services-networking/endpoint-slices.md"
+    },
+    {
+      "doc_id": "services-networking__gateway",
+      "rel_path": "services-networking/gateway.md",
+      "repo_path": "content/en/docs/concepts/services-networking/gateway.md",
+      "bytes": 12293,
+      "sha256": "d9321e65498190331b82be78d049fe1a3fbc4ab185724205e29c1d9d3906c173",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/services-networking/gateway.md"
+    },
+    {
+      "doc_id": "services-networking__ingress-controllers",
+      "rel_path": "services-networking/ingress-controllers.md",
+      "repo_path": "content/en/docs/concepts/services-networking/ingress-controllers.md",
+      "bytes": 8604,
+      "sha256": "3892dd86825234947279c5b2414d5c997edb2353141502fb9da9f9b2a669353a",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/services-networking/ingress-controllers.md"
+    },
+    {
+      "doc_id": "services-networking__ingress",
+      "rel_path": "services-networking/ingress.md",
+      "repo_path": "content/en/docs/concepts/services-networking/ingress.md",
+      "bytes": 29041,
+      "sha256": "7ecaed3ded423e38cedc74feb30a5a1f03e9053d6774c47529d8a1a9261a27f5",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/services-networking/ingress.md"
+    },
+    {
+      "doc_id": "services-networking__network-policies",
+      "rel_path": "services-networking/network-policies.md",
+      "repo_path": "content/en/docs/concepts/services-networking/network-policies.md",
+      "bytes": 23084,
+      "sha256": "c5ab165e6c6d91f6abff48b06d57a57a600d7e8c5e91c3ced2cf0cf777e409a9",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/services-networking/network-policies.md"
+    },
+    {
+      "doc_id": "services-networking__service-traffic-policy",
+      "rel_path": "services-networking/service-traffic-policy.md",
+      "repo_path": "content/en/docs/concepts/services-networking/service-traffic-policy.md",
+      "bytes": 2354,
+      "sha256": "35017c2a24874d47b58759ba0e68bd3871693d04fb0835c465bb251cf087b506",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/services-networking/service-traffic-policy.md"
+    },
+    {
+      "doc_id": "services-networking__service",
+      "rel_path": "services-networking/service.md",
+      "repo_path": "content/en/docs/concepts/services-networking/service.md",
+      "bytes": 46797,
+      "sha256": "27f1b1597aacbebce496b3f7d35318b894c1258882286f6483638392d9383260",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/services-networking/service.md"
+    },
+    {
+      "doc_id": "services-networking__topology-aware-routing",
+      "rel_path": "services-networking/topology-aware-routing.md",
+      "repo_path": "content/en/docs/concepts/services-networking/topology-aware-routing.md",
+      "bytes": 6207,
+      "sha256": "a85f631bbf00a7b40f3097453a6b58c51592991f8f56f84d57a786d8758daa15",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/services-networking/topology-aware-routing.md"
+    },
+    {
+      "doc_id": "services-networking__windows-networking",
+      "rel_path": "services-networking/windows-networking.md",
+      "repo_path": "content/en/docs/concepts/services-networking/windows-networking.md",
+      "bytes": 12876,
+      "sha256": "a672866ba3d2189cb6c31b2b44a03853e53f0ff9231f060a17f76fb8863b79ff",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/services-networking/windows-networking.md"
+    },
+    {
+      "doc_id": "storage__dynamic-provisioning",
+      "rel_path": "storage/dynamic-provisioning.md",
+      "repo_path": "content/en/docs/concepts/storage/dynamic-provisioning.md",
+      "bytes": 5125,
+      "sha256": "87c555847a8ece97931f9547cd40722e77eb3629f137ad9b78f517ba470997fa",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/storage/dynamic-provisioning.md"
+    },
+    {
+      "doc_id": "storage__ephemeral-storage",
+      "rel_path": "storage/ephemeral-storage.md",
+      "repo_path": "content/en/docs/concepts/storage/ephemeral-storage.md",
+      "bytes": 12799,
+      "sha256": "fe9015193b7265eeafb446c965648dcc92d9046eb9034d90c993801687f52d36",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/storage/ephemeral-storage.md"
+    },
+    {
+      "doc_id": "storage__ephemeral-volumes",
+      "rel_path": "storage/ephemeral-volumes.md",
+      "repo_path": "content/en/docs/concepts/storage/ephemeral-volumes.md",
+      "bytes": 13135,
+      "sha256": "7bf68923625540199cf7b3bf4c3c45fa8c7c05a9022c0cc80993e7425b4ec798",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/storage/ephemeral-volumes.md"
+    },
+    {
+      "doc_id": "storage__persistent-volumes",
+      "rel_path": "storage/persistent-volumes.md",
+      "repo_path": "content/en/docs/concepts/storage/persistent-volumes.md",
+      "bytes": 51320,
+      "sha256": "4f955d92058610b4e96825f7f000ab704491e6010d8690df638729d365f1dd5d",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/storage/persistent-volumes.md"
+    },
+    {
+      "doc_id": "storage__projected-volumes",
+      "rel_path": "storage/projected-volumes.md",
+      "repo_path": "content/en/docs/concepts/storage/projected-volumes.md",
+      "bytes": 12314,
+      "sha256": "06340fc9827591a88d7d258df225e39f30bcd5a1bf496104011a1d5bcd832f78",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/storage/projected-volumes.md"
+    },
+    {
+      "doc_id": "storage__storage-capacity",
+      "rel_path": "storage/storage-capacity.md",
+      "repo_path": "content/en/docs/concepts/storage/storage-capacity.md",
+      "bytes": 4750,
+      "sha256": "f6ce6a3839014416b72e5c5c43098357b98ae378dbd02ddaed5f09f713fe0e82",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/storage/storage-capacity.md"
+    },
+    {
+      "doc_id": "storage__storage-classes",
+      "rel_path": "storage/storage-classes.md",
+      "repo_path": "content/en/docs/concepts/storage/storage-classes.md",
+      "bytes": 23318,
+      "sha256": "4cd2d5dd45425bfbfa09108e9837112baed3f64ae1fb3f01eae57fe675cc963b",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/storage/storage-classes.md"
+    },
+    {
+      "doc_id": "storage__storage-limits",
+      "rel_path": "storage/storage-limits.md",
+      "repo_path": "content/en/docs/concepts/storage/storage-limits.md",
+      "bytes": 9336,
+      "sha256": "733cac8eb8252c5ccfef174dd0013b4e8861aad12487957d4cfa3942e627738c",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/storage/storage-limits.md"
+    },
+    {
+      "doc_id": "storage__volume-attributes-classes",
+      "rel_path": "storage/volume-attributes-classes.md",
+      "repo_path": "content/en/docs/concepts/storage/volume-attributes-classes.md",
+      "bytes": 4731,
+      "sha256": "2d5284fc37e755457bb71439cf2e26adcd5f3194c3695043d9698e5be92319c9",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/storage/volume-attributes-classes.md"
+    },
+    {
+      "doc_id": "storage__volume-health-monitoring",
+      "rel_path": "storage/volume-health-monitoring.md",
+      "repo_path": "content/en/docs/concepts/storage/volume-health-monitoring.md",
+      "bytes": 8122,
+      "sha256": "a482f15ea76af62d8d3eb94dd6a4f7912b8cc2670b4b96569e34a180896913bf",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/storage/volume-health-monitoring.md"
+    },
+    {
+      "doc_id": "storage__volume-populators-and-data-sources",
+      "rel_path": "storage/volume-populators-and-data-sources.md",
+      "repo_path": "content/en/docs/concepts/storage/volume-populators-and-data-sources.md",
+      "bytes": 7798,
+      "sha256": "60fda2ca52ac4458ae07787f66822c44d4dfdb9d6ef3ec76ce7bdf30e79e490d",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/storage/volume-populators-and-data-sources.md"
+    },
+    {
+      "doc_id": "storage__volume-pvc-datasource",
+      "rel_path": "storage/volume-pvc-datasource.md",
+      "repo_path": "content/en/docs/concepts/storage/volume-pvc-datasource.md",
+      "bytes": 3170,
+      "sha256": "2c5192b8799fc0a6fbdb4b4044b05308af43685c06f2e5f183823216f9103d25",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/storage/volume-pvc-datasource.md"
+    },
+    {
+      "doc_id": "storage__volume-snapshot-classes",
+      "rel_path": "storage/volume-snapshot-classes.md",
+      "repo_path": "content/en/docs/concepts/storage/volume-snapshot-classes.md",
+      "bytes": 3761,
+      "sha256": "34a4425079a3b84fb40a3804e3da307d4b057d1a04a688c60c25f479966d349c",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/storage/volume-snapshot-classes.md"
+    },
+    {
+      "doc_id": "storage__volume-snapshots",
+      "rel_path": "storage/volume-snapshots.md",
+      "repo_path": "content/en/docs/concepts/storage/volume-snapshots.md",
+      "bytes": 12350,
+      "sha256": "a0e5e62ed3151dcdcebc3863698cafd4a41b78db49003c537edbb1669de72c28",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/storage/volume-snapshots.md"
+    },
+    {
+      "doc_id": "storage__volumes",
+      "rel_path": "storage/volumes.md",
+      "repo_path": "content/en/docs/concepts/storage/volumes.md",
+      "bytes": 33012,
+      "sha256": "09e761354944310d6ec7fbdbdc8a92b03c0456ebe32fd5c906fdf06f62749ef7",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/storage/volumes.md"
+    },
+    {
+      "doc_id": "storage__windows-storage",
+      "rel_path": "storage/windows-storage.md",
+      "repo_path": "content/en/docs/concepts/storage/windows-storage.md",
+      "bytes": 3007,
+      "sha256": "d1bb8d245c386034a5913b238a338504c873c25977d3c6a0402f83a05cdca2ae",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/storage/windows-storage.md"
+    },
+    {
+      "doc_id": "windows__intro",
+      "rel_path": "windows/intro.md",
+      "repo_path": "content/en/docs/concepts/windows/intro.md",
+      "bytes": 21889,
+      "sha256": "33ec9d02d93d02ad63bd91e719b938cfb2780aebfbdc329f7817bebbc6cfe255",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/windows/intro.md"
+    },
+    {
+      "doc_id": "windows__user-guide",
+      "rel_path": "windows/user-guide.md",
+      "repo_path": "content/en/docs/concepts/windows/user-guide.md",
+      "bytes": 12876,
+      "sha256": "8ad7a09afe3c17dc52b2d6046d2259efa9382351d3d8c4d88d02beb8aed44b51",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/windows/user-guide.md"
+    },
+    {
+      "doc_id": "workloads__autoscaling",
+      "rel_path": "workloads/autoscaling.md",
+      "repo_path": "content/en/docs/concepts/workloads/autoscaling.md",
+      "bytes": 6610,
+      "sha256": "f90d61f0371f17c8dde5c655c5bde20cc2bb0f57e28a1c249669a28744581960",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/autoscaling.md"
+    },
+    {
+      "doc_id": "workloads__autoscaling__horizontal-pod-autoscale",
+      "rel_path": "workloads/autoscaling/horizontal-pod-autoscale.md",
+      "repo_path": "content/en/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale.md",
+      "bytes": 35036,
+      "sha256": "5fed3771caf8e7abf27d1db06dfbada8e7adb2d10d21c7d24cce1be881b42d7e",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale.md"
+    },
+    {
+      "doc_id": "workloads__autoscaling__vertical-pod-autoscale",
+      "rel_path": "workloads/autoscaling/vertical-pod-autoscale.md",
+      "repo_path": "content/en/docs/concepts/workloads/autoscaling/vertical-pod-autoscale.md",
+      "bytes": 14245,
+      "sha256": "4b24404e75ee420b9cbd8cfe8b6b337d3ab4c7fb27faaf86d64093b48b60a549",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/autoscaling/vertical-pod-autoscale.md"
+    },
+    {
+      "doc_id": "workloads__compositepodgroup-api__lifecycle",
+      "rel_path": "workloads/compositepodgroup-api/lifecycle.md",
+      "repo_path": "content/en/docs/concepts/workloads/compositepodgroup-api/lifecycle.md",
+      "bytes": 5655,
+      "sha256": "9478546a76f236ee40aa169bb7ef8ffab5fac95a5105e0f58844d9628bc7a049",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/compositepodgroup-api/lifecycle.md"
+    },
+    {
+      "doc_id": "workloads__controllers__cron-jobs",
+      "rel_path": "workloads/controllers/cron-jobs.md",
+      "repo_path": "content/en/docs/concepts/workloads/controllers/cron-jobs.md",
+      "bytes": 14448,
+      "sha256": "4a8c404af0cfcb8a71a3411f68a93b7cae4d704eae57e2710a69dfd74809c26c",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/controllers/cron-jobs.md"
+    },
+    {
+      "doc_id": "workloads__controllers__daemonset",
+      "rel_path": "workloads/controllers/daemonset.md",
+      "repo_path": "content/en/docs/concepts/workloads/controllers/daemonset.md",
+      "bytes": 14881,
+      "sha256": "31027b1dd7994cb351332030c0a97c62ae6c33419fef3e2dd18dd679e7c7a84c",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/controllers/daemonset.md"
+    },
+    {
+      "doc_id": "workloads__controllers__deployment",
+      "rel_path": "workloads/controllers/deployment.md",
+      "repo_path": "content/en/docs/concepts/workloads/controllers/deployment.md",
+      "bytes": 67783,
+      "sha256": "3316e8b6e1a5a01cdbefe12f908162d556f10aeb31223889d577204a8be6f6c7",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/controllers/deployment.md"
+    },
+    {
+      "doc_id": "workloads__controllers__job",
+      "rel_path": "workloads/controllers/job.md",
+      "repo_path": "content/en/docs/concepts/workloads/controllers/job.md",
+      "bytes": 73388,
+      "sha256": "fa1888472874bc4dd2ab3c355e4bc7fc132340defb24115c76681616ac710c27",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/controllers/job.md"
+    },
+    {
+      "doc_id": "workloads__controllers__replicaset",
+      "rel_path": "workloads/controllers/replicaset.md",
+      "repo_path": "content/en/docs/concepts/workloads/controllers/replicaset.md",
+      "bytes": 19303,
+      "sha256": "973d23febbb9c5c8dc791d9301f5c15d4a05b96a36550f5099ce443fed4602b9",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/controllers/replicaset.md"
+    },
+    {
+      "doc_id": "workloads__controllers__replicationcontroller",
+      "rel_path": "workloads/controllers/replicationcontroller.md",
+      "repo_path": "content/en/docs/concepts/workloads/controllers/replicationcontroller.md",
+      "bytes": 18779,
+      "sha256": "d8e26014f661fecdf89a816019e1273f8ff3439bf99ba3fb305142353d573b77",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/controllers/replicationcontroller.md"
+    },
+    {
+      "doc_id": "workloads__controllers__statefulset",
+      "rel_path": "workloads/controllers/statefulset.md",
+      "repo_path": "content/en/docs/concepts/workloads/controllers/statefulset.md",
+      "bytes": 27464,
+      "sha256": "0a977a0fd278d02b3b377495a2d0bdbcfae122b125d3bab383bd6498b23b4bf4",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/controllers/statefulset.md"
+    },
+    {
+      "doc_id": "workloads__controllers__ttlafterfinished",
+      "rel_path": "workloads/controllers/ttlafterfinished.md",
+      "repo_path": "content/en/docs/concepts/workloads/controllers/ttlafterfinished.md",
+      "bytes": 4008,
+      "sha256": "ce1f476bd9bc596535efed8e57b292ae475931baa14d2496112dee1717b19c41",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/controllers/ttlafterfinished.md"
+    },
+    {
+      "doc_id": "workloads__management",
+      "rel_path": "workloads/management.md",
+      "repo_path": "content/en/docs/concepts/workloads/management.md",
+      "bytes": 10426,
+      "sha256": "a25885a8352104342f80ec0e2f094dc0a163a9ea5e6e2d97092723aa4643a9f7",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/management.md"
+    },
+    {
+      "doc_id": "workloads__podgroup-api__lifecycle",
+      "rel_path": "workloads/podgroup-api/lifecycle.md",
+      "repo_path": "content/en/docs/concepts/workloads/podgroup-api/lifecycle.md",
+      "bytes": 4535,
+      "sha256": "297f01967a5709f6c8ff4d75754325d5a1d5aab6ee2617c9569ad97e1c5f05b1",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/podgroup-api/lifecycle.md"
+    },
+    {
+      "doc_id": "workloads__pods__advanced-pod-config",
+      "rel_path": "workloads/pods/advanced-pod-config.md",
+      "repo_path": "content/en/docs/concepts/workloads/pods/advanced-pod-config.md",
+      "bytes": 9490,
+      "sha256": "ab61c6deaaadec5e874a501c81ef805520216f84ce397c3b7c093507569367b6",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/pods/advanced-pod-config.md"
+    },
+    {
+      "doc_id": "workloads__pods__disruptions",
+      "rel_path": "workloads/pods/disruptions.md",
+      "repo_path": "content/en/docs/concepts/workloads/pods/disruptions.md",
+      "bytes": 20198,
+      "sha256": "634e642d1e884fba5cc420cb5d7b8e1160c88dfbecabd501fff6d54429722ca8",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/pods/disruptions.md"
+    },
+    {
+      "doc_id": "workloads__pods__downward-api",
+      "rel_path": "workloads/pods/downward-api.md",
+      "repo_path": "content/en/docs/concepts/workloads/pods/downward-api.md",
+      "bytes": 5892,
+      "sha256": "3e860b0ede0909f5e238f888fbf95003d60ee19586213f19086f42709375a085",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/pods/downward-api.md"
+    },
+    {
+      "doc_id": "workloads__pods__dynamic-containers",
+      "rel_path": "workloads/pods/dynamic-containers.md",
+      "repo_path": "content/en/docs/concepts/workloads/pods/dynamic-containers.md",
+      "bytes": 11316,
+      "sha256": "658c70cf26dda6a96c214d3a7a2c5f39fc65705265310d54bb5b8662e0851abd",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/pods/dynamic-containers.md"
+    },
+    {
+      "doc_id": "workloads__pods__ephemeral-containers",
+      "rel_path": "workloads/pods/ephemeral-containers.md",
+      "repo_path": "content/en/docs/concepts/workloads/pods/ephemeral-containers.md",
+      "bytes": 4706,
+      "sha256": "7d77fd1618e3a7cd52ef5480e2c2bdfd91a84cd53673331860bfe18d3b5ee7c9",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/pods/ephemeral-containers.md"
+    },
+    {
+      "doc_id": "workloads__pods__init-containers",
+      "rel_path": "workloads/pods/init-containers.md",
+      "repo_path": "content/en/docs/concepts/workloads/pods/init-containers.md",
+      "bytes": 15351,
+      "sha256": "96bbfeaaa40b3eaacce7e9c0e2af935930711b39a0dd14888eb17abfca250fca",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/pods/init-containers.md"
+    },
+    {
+      "doc_id": "workloads__pods__pod-condition",
+      "rel_path": "workloads/pods/pod-condition.md",
+      "repo_path": "content/en/docs/concepts/workloads/pods/pod-condition.md",
+      "bytes": 15180,
+      "sha256": "0b4ca75ccd51547331144bcc0bbcd2af326783e46497282b8b2e3caa2c9a42af",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/pods/pod-condition.md"
+    },
+    {
+      "doc_id": "workloads__pods__pod-hostname",
+      "rel_path": "workloads/pods/pod-hostname.md",
+      "repo_path": "content/en/docs/concepts/workloads/pods/pod-hostname.md",
+      "bytes": 5065,
+      "sha256": "681d2d0c81ccc032d1c31ed190e4cbb068ba3ac23c8f161dd420f4aed2d7cdd7",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/pods/pod-hostname.md"
+    },
+    {
+      "doc_id": "workloads__pods__pod-lifecycle",
+      "rel_path": "workloads/pods/pod-lifecycle.md",
+      "repo_path": "content/en/docs/concepts/workloads/pods/pod-lifecycle.md",
+      "bytes": 47113,
+      "sha256": "b46ac9426048eefb47980bf4cd9faf9c90febc7bb4058e21c2307f488c140324",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/pods/pod-lifecycle.md"
+    },
+    {
+      "doc_id": "workloads__pods__pod-qos",
+      "rel_path": "workloads/pods/pod-qos.md",
+      "repo_path": "content/en/docs/concepts/workloads/pods/pod-qos.md",
+      "bytes": 16796,
+      "sha256": "a4b7c6e8bfe035b0a7cea796299d2c9ee0cfbd478e3ee020214c6300195e6311",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/pods/pod-qos.md"
+    },
+    {
+      "doc_id": "workloads__pods__pod-termination",
+      "rel_path": "workloads/pods/pod-termination.md",
+      "repo_path": "content/en/docs/concepts/workloads/pods/pod-termination.md",
+      "bytes": 12000,
+      "sha256": "e6ae6a1632a861476cca3338d5e5e29f8944715d1ced0c56d3b023dc14f07f20",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/pods/pod-termination.md"
+    },
+    {
+      "doc_id": "workloads__pods__probes",
+      "rel_path": "workloads/pods/probes.md",
+      "repo_path": "content/en/docs/concepts/workloads/pods/probes.md",
+      "bytes": 22612,
+      "sha256": "f9dc54a8b5490b493d5ac6741dc3b276fd1d48ac3fe82a0e1987251d6f36410b",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/pods/probes.md"
+    },
+    {
+      "doc_id": "workloads__pods__scheduling-group",
+      "rel_path": "workloads/pods/scheduling-group.md",
+      "repo_path": "content/en/docs/concepts/workloads/pods/scheduling-group.md",
+      "bytes": 3207,
+      "sha256": "fa9007efb34de7a6ae2fef30815292961c063748725be4272c12d16d945ec528",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/pods/scheduling-group.md"
+    },
+    {
+      "doc_id": "workloads__pods__sidecar-containers",
+      "rel_path": "workloads/pods/sidecar-containers.md",
+      "repo_path": "content/en/docs/concepts/workloads/pods/sidecar-containers.md",
+      "bytes": 8453,
+      "sha256": "086f4ff507f673fd4cc63b7debf622767f79c17a62125090b2de610a381104fc",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/pods/sidecar-containers.md"
+    },
+    {
+      "doc_id": "workloads__pods__static-pods",
+      "rel_path": "workloads/pods/static-pods.md",
+      "repo_path": "content/en/docs/concepts/workloads/pods/static-pods.md",
+      "bytes": 3443,
+      "sha256": "41326c85036f50362741467fb66234f44036deb6642b089967585d3bda375301",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/pods/static-pods.md"
+    },
+    {
+      "doc_id": "workloads__pods__user-namespaces",
+      "rel_path": "workloads/pods/user-namespaces.md",
+      "repo_path": "content/en/docs/concepts/workloads/pods/user-namespaces.md",
+      "bytes": 15074,
+      "sha256": "020c3afacbf3e77ec16f8bf3549e1130095f4b5d90fc59bdbde07ef6fca0f948",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/pods/user-namespaces.md"
+    },
+    {
+      "doc_id": "workloads__workload-api__disruption-and-priority",
+      "rel_path": "workloads/workload-api/disruption-and-priority.md",
+      "repo_path": "content/en/docs/concepts/workloads/workload-api/disruption-and-priority.md",
+      "bytes": 9379,
+      "sha256": "a10dbd485e5d8b853668b8589584cc7545c3f660ae421bfb0bfcad0f8ea369a5",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/workload-api/disruption-and-priority.md"
+    },
+    {
+      "doc_id": "workloads__workload-api__policies",
+      "rel_path": "workloads/workload-api/policies.md",
+      "repo_path": "content/en/docs/concepts/workloads/workload-api/policies.md",
+      "bytes": 5106,
+      "sha256": "75565ead60e24acbaef77b7385657d3a00c70f6459b525f019307244607720b5",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/workload-api/policies.md"
+    },
+    {
+      "doc_id": "workloads__workload-api__topology-aware-scheduling",
+      "rel_path": "workloads/workload-api/topology-aware-scheduling.md",
+      "repo_path": "content/en/docs/concepts/workloads/workload-api/topology-aware-scheduling.md",
+      "bytes": 11189,
+      "sha256": "16e721d836c5f390b60398531a2e74b864c6c2d6d4a43a34c0ce96f9cf9dc545",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/workload-api/topology-aware-scheduling.md"
+    },
+    {
+      "doc_id": "workloads__workload-api__workloadbuilder",
+      "rel_path": "workloads/workload-api/workloadbuilder.md",
+      "repo_path": "content/en/docs/concepts/workloads/workload-api/workloadbuilder.md",
+      "bytes": 19005,
+      "sha256": "f12863caf429ba863170ab2fdc914852d1d70c15fcbcda8825cf63dd45a9741b",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/11d429727d28a840af686364573c5fee0f3f3b9c/content/en/docs/concepts/workloads/workload-api/workloadbuilder.md"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+# Hosted-provider template (OpenAI-compatible APIs such as TokenHarbour).
+#
+# HOW TO USE
+#   1. Copy this file to `gateway.hosted.yaml` in the same folder.
+#      (`*.hosted.yaml` is gitignored, so your key stays out of version control.)
+#   2. Fill in base_url, model IDs and the API key.
+#      Recommended: keep the key in an environment variable and reference it
+#      as ${TOKENHARBOUR_API_KEY}; pasting it directly into the gitignored
+#      gateway.hosted.yaml also works for local use.
+#   3. Start the gateway pointed at this file:
+#        PowerShell:  $env:GATEWAY_CONFIG="llm-gateway/configs/gateway.hosted.yaml"; python -m gateway.cli serve
+#      RAG and the analyst keep calling http://127.0.0.1:8001/v1 unchanged.
+#
+# NOTES
+#   - `base_url` must be the OpenAI-compatible prefix that has /chat/completions
+#     under it (usually ending in /v1).
+#   - strong and cheap can point at the same provider with two different model
+#     IDs. If you only configure one model, set both entries to it; the router
+#     still works, cost savings will simply be zero.
+#   - Update the *_cost_per_1m values to the provider's real prices so cost
+#     numbers become actual spend instead of shadow prices.
+#   - The `coder` provider is used by Project 3 (text-to-SQL) via model="coder".
+#   - Environment placeholders like ${VAR} and ${VAR:-default} are expanded
+#     when the YAML is loaded.
+
+routing:
+  policy: routed
+  strong_provider: strong
+  cheap_provider: cheap
+  rules:
+    strong_if_prompt_tokens_gte: 90
+    strong_keywords:
+      - "\\b(calculate|compute|solve|evaluate)\\b"
+      - "\\bhow (many|much|far|long|old|fast|often)\\b"
+      - "\\bwhat (is|was|are|were) the (total|average|sum|difference|product|cost|price|profit|percent|percentage|number|value)\\b"
+      - "\\b(percent|percentage) of\\b"
+      - "\\b(altogether|in total|remaining|left over)\\b"
+      - "\\bif\\b.+\\b(how many|how much|how far|how long|how old|what is|what was|what fraction|what percent)\\b"
+      - "\\b(twice|thrice|half as many|double|triple)\\b"
+      - "\\bper (hour|day|minute|person|item|week|month|year)\\b"
+      - "\\b(probability|equation|ratio)\\b"
+      - "\\b(profit|revenue|discount|interest|speed|distance)\\b.*\\b(what|how|which|if|find|calculate)\\b"
+      - "\\bstep[- ]by[- ]step\\b"
+    classification_keywords:
+      - "\\bclassify\\b"
+      - "\\bsentiment\\b"
+      - "\\btopic\\b"
+      - "\\bcategory\\b"
+      - "\\blabel\\b"
+    escalate_on_invalid_json: true
+
+fallback_order: [strong, cheap]
+
+providers:
+  - name: strong
+    base_url: "https://YOUR-TOKENHARBOUR-BASE-URL/v1"
+    model: "YOUR-STRONG-MODEL-ID"
+    api_key: "${TOKENHARBOUR_API_KEY}"
+    tier: strong
+    input_cost_per_1m: 2.00
+    output_cost_per_1m: 8.00
+    timeout_s: 120
+    max_context_tokens: 32768
+  - name: cheap
+    base_url: "https://YOUR-TOKENHARBOUR-BASE-URL/v1"
+    model: "YOUR-CHEAP-MODEL-ID"
+    api_key: "${TOKENHARBOUR_API_KEY}"
+    tier: cheap
+    input_cost_per_1m: 0.15
+    output_cost_per_1m: 0.60
+    timeout_s: 120
+    max_context_tokens: 32768
+  - name: coder
+    base_url: "https://YOUR-TOKENHARBOUR-BASE-URL/v1"
+    model: "YOUR-CODE-MODEL-ID"
+    api_key: "${TOKENHARBOUR_API_KEY}"
+    tier: strong
+    input_cost_per_1m: 0.50
+    output_cost_per_1m: 2.00
+    timeout_s: 120
+    max_context_tokens: 32768
+
+retry:
+  max_attempts: 3
+  base_delay_s: 0.5
+  max_delay_s: 8.0
+
+circuit_breaker:
+  failure_threshold: 5
+  cooldown_s: 30.0
+  half_open_max_calls: 1
+
+cache:
+  enabled: true
+  backend: memory
+  ttl_s: 3600
+  max_entries: 4096
+  only_temperature_zero: true
+  semantic:
+    enabled: false
+    threshold: 0.93
+    max_entries: 1024
+
+storage:
+  backend: sqlite
+  sqlite_path: artifacts/gateway/gateway.db
+
+budgets:
+  backend: memory
+
+api_keys:
+  - key: "sk-local-dev"
+    id: local-dev
+    rpm: 600
+    daily_budget_usd: 25.0

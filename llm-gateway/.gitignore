@@ -1,0 +1,36 @@
+# Local environments / build caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+
+# Runtime artifacts, databases and logs
+artifacts/
+results/loadtest/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.log
+*.tmp
+*.part
+
+# Secrets / local config overrides (gateway.hosted.example.yaml stays tracked)
+.env
+.env.*
+*.local
+configs/*.hosted.yaml
+configs/*.local.yaml
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

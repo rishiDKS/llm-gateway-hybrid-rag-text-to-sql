@@ -1,0 +1,125 @@
+# Full stack for the three-project AI platform.
+#
+#   docker compose up -d --build
+#   open http://127.0.0.1:8001/dashboard  (gateway dashboard)
+#   open http://127.0.0.1:8501            (data analyst UI)
+#   open http://127.0.0.1:3000            (Grafana, admin/admin by default -> change it)
+#
+# Each image builds from the workspace root context (.) with its own Dockerfile
+# (llm-gateway/Dockerfile, hybrid-rag/Dockerfile, data-analyst/Dockerfile); the
+# Dockerfile copies shared/ and that project folder and installs platform-shared
+# as a separate package before the project. Build one image from the workspace
+# root with `docker build -f <project>/Dockerfile -t <name> .`.
+#
+# Prerequisites on the host:
+#   * local llama.cpp servers are already running on the host (gateway reaches them via
+#     host.docker.internal:11435/11436/11438 - see scripts/serve_models.py), OR create
+#     llm-gateway/configs/gateway.hosted.yaml from gateway.hosted.example.yaml and set
+#     GATEWAY_CONFIG=/app/configs/gateway.hosted.yaml on the gateway service.
+#   * hybrid-rag/data contains built corpus + indexes (scripts/bootstrap.py builds them).
+#   * Spider data is present under ./data/raw/spider (or set SPIDER_HOST_DIR).
+#   * after the stack is up, ingest the Spider collections into RAG:
+#       python data-analyst/scripts/ingest_spider.py --rag-base-url http://127.0.0.1:8002
+#
+# Note: the Dockerfiles and this compose file were syntax-validated only; the Docker
+# daemon was not available on the build machine (see README "Deployment").
+name: ai-platform
+
+services:
+  gateway:
+    build:
+      context: .
+      dockerfile: llm-gateway/Dockerfile
+    image: ai-platform/llm-gateway:local
+    environment:
+      GATEWAY_CONFIG: /app/configs/gateway.docker.yaml
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "8001:8001"
+    volumes:
+      - gateway_artifacts:/app/artifacts
+    restart: unless-stopped
+
+  rag:
+    build:
+      context: .
+      dockerfile: hybrid-rag/Dockerfile
+    image: ai-platform/hybrid-rag:local
+    environment:
+      GATEWAY_BASE_URL: http://gateway:8001/v1
+      GATEWAY_API_KEY: ${GATEWAY_API_KEY:-sk-local-dev}
+      RAG_INDEX_DIR: /app/data/index
+      RAG_CORPUS_DIR: /app/data/corpus
+      HF_HOME: /data/hf
+    ports:
+      - "8002:8002"
+    volumes:
+      # corpus + built indexes come from the host (run `python scripts/bootstrap.py` first);
+      # the index directory is writable because Spider ingestion adds collections to it.
+      - ./hybrid-rag/data/corpus:/app/data/corpus:ro
+      - ./hybrid-rag/data/index:/app/data/index
+      - hf_cache:/data/hf
+    depends_on:
+      gateway:
+        condition: service_healthy
+    restart: unless-stopped
+
+  analyst:
+    build:
+      context: .
+      dockerfile: data-analyst/Dockerfile
+    image: ai-platform/data-analyst:local
+    environment:
+      GATEWAY_BASE_URL: http://gateway:8001/v1
+      GATEWAY_API_KEY: ${GATEWAY_API_KEY:-sk-local-dev}
+      RAG_BASE_URL: http://rag:8002
+      SPIDER_DIR: /data/spider
+    ports:
+      - "8501:8501"
+    volumes:
+      - ${SPIDER_HOST_DIR:-./data/raw/spider}:/data/spider:ro
+      - ./data-analyst/results:/app/results
+    depends_on:
+      gateway:
+        condition: service_healthy
+      rag:
+        condition: service_healthy
+    restart: unless-stopped
+
+  prometheus:
+    image: prom/prometheus:v2.54.1
+    command:
+      - --config.file=/etc/prometheus/prometheus.yml
+      - --storage.tsdb.path=/prometheus
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./deploy/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus_data:/prometheus
+    depends_on:
+      gateway:
+        condition: service_healthy
+    restart: unless-stopped
+
+  grafana:
+    image: grafana/grafana:11.2.0
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:-admin}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./deploy/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./deploy/grafana/dashboards:/var/lib/grafana/dashboards:ro
+      - grafana_data:/var/lib/grafana
+    depends_on:
+      - prometheus
+    restart: unless-stopped
+
+volumes:
+  gateway_artifacts:
+  hf_cache:
+  prometheus_data:
+  grafana_data:

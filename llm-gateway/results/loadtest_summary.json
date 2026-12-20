@@ -1,0 +1,316 @@
+{
+  "config": {
+    "locust_version": "2.48.0",
+    "upstream_latency_ms": 20,
+    "duration_s": 15,
+    "cache_duration_s": 12,
+    "levels": [
+      1,
+      5,
+      10,
+      20,
+      40
+    ],
+    "mix": {
+      "cheap": 0.8,
+      "strong": 0.2
+    },
+    "gateway_policy": "routed",
+    "storage_backend": "sqlite"
+  },
+  "levels": [
+    {
+      "concurrency": 1,
+      "duration_s": 15,
+      "aggregated": {
+        "requests": 288,
+        "failures": 0,
+        "rps": 20.484567685177197,
+        "mean_ms": 38.92217673612524,
+        "median_ms": 36.0,
+        "p50_ms": 36.0,
+        "p90_ms": 40.0,
+        "p95_ms": 46.0,
+        "p99_ms": 54.0,
+        "max_ms": 369.0,
+        "failures_per_s": 0.0
+      },
+      "routes": {
+        "routed:cheap-classify": {
+          "requests": 226,
+          "failures": 0,
+          "rps": 16.074695475173773,
+          "mean_ms": 38.0235734513901,
+          "median_ms": 36.0,
+          "p50_ms": 36.0,
+          "p90_ms": 40.0,
+          "p95_ms": 46.0,
+          "p99_ms": 52.0,
+          "max_ms": 279.0,
+          "failures_per_s": 0.0
+        },
+        "routed:strong-reasoning": {
+          "requests": 62,
+          "failures": 0,
+          "rps": 4.409872210003424,
+          "mean_ms": 42.19773064499849,
+          "median_ms": 37.0,
+          "p50_ms": 37.0,
+          "p90_ms": 39.0,
+          "p95_ms": 41.0,
+          "p99_ms": 369.0,
+          "max_ms": 369.0,
+          "failures_per_s": 0.0
+        }
+      },
+      "locust_stats_csv": "loadtest_stats_u1.csv"
+    },
+    {
+      "concurrency": 5,
+      "duration_s": 15,
+      "aggregated": {
+        "requests": 1378,
+        "failures": 0,
+        "rps": 95.04843431297026,
+        "mean_ms": 46.57452227866682,
+        "median_ms": 44.0,
+        "p50_ms": 44.0,
+        "p90_ms": 59.0,
+        "p95_ms": 62.0,
+        "p99_ms": 66.0,
+        "max_ms": 330.0,
+        "failures_per_s": 0.0
+      },
+      "routes": {
+        "routed:cheap-classify": {
+          "requests": 1113,
+          "failures": 0,
+          "rps": 76.76988925278367,
+          "mean_ms": 46.02130575023231,
+          "median_ms": 44.0,
+          "p50_ms": 44.0,
+          "p90_ms": 59.0,
+          "p95_ms": 61.0,
+          "p99_ms": 65.0,
+          "max_ms": 320.0,
+          "failures_per_s": 0.0
+        },
+        "routed:strong-reasoning": {
+          "requests": 265,
+          "failures": 0,
+          "rps": 18.278545060186588,
+          "mean_ms": 48.89803169809176,
+          "median_ms": 48.0,
+          "p50_ms": 48.0,
+          "p90_ms": 60.0,
+          "p95_ms": 63.0,
+          "p99_ms": 69.0,
+          "max_ms": 330.0,
+          "failures_per_s": 0.0
+        }
+      },
+      "locust_stats_csv": "loadtest_stats_u5.csv"
+    },
+    {
+      "concurrency": 10,
+      "duration_s": 15,
+      "aggregated": {
+        "requests": 3293,
+        "failures": 0,
+        "rps": 225.68232746939867,
+        "mean_ms": 38.7324004250102,
+        "median_ms": 38.0,
+        "p50_ms": 38.0,
+        "p90_ms": 48.0,
+        "p95_ms": 53.0,
+        "p99_ms": 64.0,
+        "max_ms": 85.0,
+        "failures_per_s": 0.0
+      },
+      "routes": {
+        "routed:cheap-classify": {
+          "requests": 2656,
+          "failures": 0,
+          "rps": 182.02619549308318,
+          "mean_ms": 38.45507571528638,
+          "median_ms": 37.0,
+          "p50_ms": 37.0,
+          "p90_ms": 48.0,
+          "p95_ms": 53.0,
+          "p99_ms": 63.0,
+          "max_ms": 82.0,
+          "failures_per_s": 0.0
+        },
+        "routed:strong-reasoning": {
+          "requests": 637,
+          "failures": 0,
+          "rps": 43.65613197631551,
+          "mean_ms": 39.888718209981086,
+          "median_ms": 39.0,
+          "p50_ms": 39.0,
+          "p90_ms": 49.0,
+          "p95_ms": 57.0,
+          "p99_ms": 65.0,
+          "max_ms": 85.0,
+          "failures_per_s": 0.0
+        }
+      },
+      "locust_stats_csv": "loadtest_stats_u10.csv"
+    },
+    {
+      "concurrency": 20,
+      "duration_s": 15,
+      "aggregated": {
+        "requests": 6316,
+        "failures": 0,
+        "rps": 429.3264981360085,
+        "mean_ms": 43.104160465560156,
+        "median_ms": 41.0,
+        "p50_ms": 41.0,
+        "p90_ms": 56.0,
+        "p95_ms": 62.0,
+        "p99_ms": 77.0,
+        "max_ms": 130.0,
+        "failures_per_s": 0.0
+      },
+      "routes": {
+        "routed:cheap-classify": {
+          "requests": 5053,
+          "failures": 0,
+          "rps": 343.4747933947516,
+          "mean_ms": 43.23121603007853,
+          "median_ms": 41.0,
+          "p50_ms": 41.0,
+          "p90_ms": 57.0,
+          "p95_ms": 63.0,
+          "p99_ms": 79.0,
+          "max_ms": 130.0,
+          "failures_per_s": 0.0
+        },
+        "routed:strong-reasoning": {
+          "requests": 1263,
+          "failures": 0,
+          "rps": 85.85170474125692,
+          "mean_ms": 42.595837609256655,
+          "median_ms": 41.0,
+          "p50_ms": 41.0,
+          "p90_ms": 51.0,
+          "p95_ms": 57.0,
+          "p99_ms": 64.0,
+          "max_ms": 85.0,
+          "failures_per_s": 0.0
+        }
+      },
+      "locust_stats_csv": "loadtest_stats_u20.csv"
+    },
+    {
+      "concurrency": 40,
+      "duration_s": 15,
+      "aggregated": {
+        "requests": 2849,
+        "failures": 0,
+        "rps": 192.2548308531304,
+        "mean_ms": 203.59667297307118,
+        "median_ms": 120.0,
+        "p50_ms": 120.0,
+        "p90_ms": 450.0,
+        "p95_ms": 580.0,
+        "p99_ms": 940.0,
+        "max_ms": 1582.0,
+        "failures_per_s": 0.0
+      },
+      "routes": {
+        "routed:cheap-classify": {
+          "requests": 2273,
+          "failures": 0,
+          "rps": 153.38547930121635,
+          "mean_ms": 233.6515164101637,
+          "median_ms": 170.0,
+          "p50_ms": 170.0,
+          "p90_ms": 490.0,
+          "p95_ms": 630.0,
+          "p99_ms": 1000.0,
+          "max_ms": 1582.0,
+          "failures_per_s": 0.0
+        },
+        "routed:strong-reasoning": {
+          "requests": 576,
+          "failures": 0,
+          "rps": 38.86935155191404,
+          "mean_ms": 84.99483420135019,
+          "median_ms": 82.0,
+          "p50_ms": 82.0,
+          "p90_ms": 100.0,
+          "p95_ms": 110.0,
+          "p99_ms": 180.0,
+          "max_ms": 248.0,
+          "failures_per_s": 0.0
+        }
+      },
+      "locust_stats_csv": "loadtest_stats_u40.csv"
+    }
+  ],
+  "cache_run": {
+    "concurrency": 20,
+    "duration_s": 12,
+    "aggregated": {
+      "requests": 6218,
+      "failures": 0,
+      "rps": 563.7684395251572,
+      "mean_ms": 30.36131383074897,
+      "median_ms": 28.0,
+      "p50_ms": 28.0,
+      "p90_ms": 33.0,
+      "p95_ms": 36.0,
+      "p99_ms": 51.0,
+      "max_ms": 740.0,
+      "failures_per_s": 0.0
+    },
+    "routes": {
+      "routed:cheap-classify": {
+        "requests": 4933,
+        "failures": 0,
+        "rps": 447.2611309388229,
+        "mean_ms": 30.489330974975836,
+        "median_ms": 28.0,
+        "p50_ms": 28.0,
+        "p90_ms": 33.0,
+        "p95_ms": 36.0,
+        "p99_ms": 51.0,
+        "max_ms": 740.0,
+        "failures_per_s": 0.0
+      },
+      "routed:strong-reasoning": {
+        "requests": 1285,
+        "failures": 0,
+        "rps": 116.50730858633436,
+        "mean_ms": 29.869867470849247,
+        "median_ms": 28.0,
+        "p50_ms": 28.0,
+        "p90_ms": 34.0,
+        "p95_ms": 37.0,
+        "p99_ms": 53.0,
+        "max_ms": 710.0,
+        "failures_per_s": 0.0
+      }
+    },
+    "gateway_cache_stats": {
+      "lookups": 6228,
+      "exact_hits": 6198,
+      "semantic_hits": 0,
+      "misses": 30,
+      "skipped": 0,
+      "stores": 30
+    },
+    "gateway_log_summary": {
+      "total_requests": 6228,
+      "ok_requests": 6228,
+      "total_cost_usd": 0.0008491999999999999,
+      "avg_latency_ms": 1.0260228002569043,
+      "cache_hits": 6198,
+      "fallbacks": 0
+    },
+    "locust_stats_csv": "loadtest_stats_cache.csv"
+  },
+  "notes": "- With the cache off, throughput rises from 20.5 req/s at concurrency 1 to a measured peak of 429.3 req/s at concurrency 20; remaining latencies reflect queueing behind the single-process asyncio gateway, the per-request SQLite log write, and the mock upstreams' 20 ms sleep.\n- At concurrency 40 the single gateway process is saturated: throughput falls to 192.3 req/s, mean latency rises to 203.6 ms and p95 to 580.0 ms (max 1582.0 ms).\n- At concurrency 1 each request takes about 38.9 ms end-to-end against a 20 ms upstream, i.e. roughly 18.9 ms of gateway + HTTP + logging overhead per request; p99 grows with concurrency as expected.\n- With the exact cache on, 6198 of the 6218 Locust requests (99.7%) were served from cache (`lookups=6228, misses=30, stores=30`, including warm-up calls), lifting throughput to 563.8 req/s and cutting p50 to 28.0 ms because hits skip the upstream call. This is the expected payoff for repeated prompts (temperature 0 only).\n- Caveats: single gateway process, SQLite logging in the request path, mocks on the same machine (localhost); these are relative scaling numbers on a 16-vCPU laptop, not a production capacity claim."
+}

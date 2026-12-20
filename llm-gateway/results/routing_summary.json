@@ -1,0 +1,241 @@
+{
+  "policies": {
+    "always_strong": {
+      "requests": 100,
+      "correct": 83,
+      "accuracy": 0.83,
+      "unique_tasks": 80,
+      "unique_accuracy": 0.8125,
+      "cost_usd": 0.06538,
+      "avg_cost_per_request_usd": 0.0006538,
+      "cost_per_correct_usd": 0.000788,
+      "latency_ms": {
+        "mean": 3944.8,
+        "p50": 787.9,
+        "p95": 14587.4,
+        "p99": 18863.4,
+        "total_s": 394.5
+      },
+      "by_category": {
+        "sentiment": {
+          "n": 40,
+          "correct": 35,
+          "accuracy": 0.875,
+          "avg_latency_ms": 473.2,
+          "total_cost_usd": 0.005394
+        },
+        "topic": {
+          "n": 30,
+          "correct": 22,
+          "accuracy": 0.7333,
+          "avg_latency_ms": 871.0,
+          "total_cost_usd": 0.00775
+        },
+        "math": {
+          "n": 30,
+          "correct": 26,
+          "accuracy": 0.8667,
+          "avg_latency_ms": 11647.5,
+          "total_cost_usd": 0.052236
+        }
+      },
+      "providers": {
+        "strong": 100
+      },
+      "cache_hits": 0,
+      "fallbacks": 0,
+      "errors": 0,
+      "avg_completion_tokens": 49.4
+    },
+    "always_cheap": {
+      "requests": 100,
+      "correct": 69,
+      "accuracy": 0.69,
+      "unique_tasks": 80,
+      "unique_accuracy": 0.6625,
+      "cost_usd": 0.00509,
+      "avg_cost_per_request_usd": 5.09e-05,
+      "cost_per_correct_usd": 7.4e-05,
+      "latency_ms": {
+        "mean": 2286.4,
+        "p50": 387.5,
+        "p95": 9337.8,
+        "p99": 11278.6,
+        "total_s": 228.6
+      },
+      "by_category": {
+        "sentiment": {
+          "n": 40,
+          "correct": 35,
+          "accuracy": 0.875,
+          "avg_latency_ms": 242.0,
+          "total_cost_usd": 0.000405
+        },
+        "topic": {
+          "n": 30,
+          "correct": 20,
+          "accuracy": 0.6667,
+          "avg_latency_ms": 444.6,
+          "total_cost_usd": 0.000582
+        },
+        "math": {
+          "n": 30,
+          "correct": 14,
+          "accuracy": 0.4667,
+          "avg_latency_ms": 6854.1,
+          "total_cost_usd": 0.004104
+        }
+      },
+      "providers": {
+        "cheap": 100
+      },
+      "cache_hits": 0,
+      "fallbacks": 0,
+      "errors": 0,
+      "avg_completion_tokens": 52.5
+    },
+    "routed": {
+      "requests": 100,
+      "correct": 82,
+      "accuracy": 0.82,
+      "unique_tasks": 80,
+      "unique_accuracy": 0.8,
+      "cost_usd": 0.053664,
+      "avg_cost_per_request_usd": 0.00053664,
+      "cost_per_correct_usd": 0.000654,
+      "latency_ms": {
+        "mean": 6534.6,
+        "p50": 631.3,
+        "p95": 28392.4,
+        "p99": 36499.5,
+        "total_s": 653.5
+      },
+      "by_category": {
+        "sentiment": {
+          "n": 40,
+          "correct": 35,
+          "accuracy": 0.875,
+          "avg_latency_ms": 418.9,
+          "total_cost_usd": 0.000405
+        },
+        "topic": {
+          "n": 30,
+          "correct": 20,
+          "accuracy": 0.6667,
+          "avg_latency_ms": 767.2,
+          "total_cost_usd": 0.001762
+        },
+        "math": {
+          "n": 30,
+          "correct": 27,
+          "accuracy": 0.9,
+          "avg_latency_ms": 20456.2,
+          "total_cost_usd": 0.051498
+        }
+      },
+      "providers": {
+        "strong": 33,
+        "cheap": 67
+      },
+      "cache_hits": 0,
+      "fallbacks": 0,
+      "errors": 0,
+      "avg_completion_tokens": 50.0
+    },
+    "routed_cache": {
+      "requests": 100,
+      "correct": 80,
+      "accuracy": 0.8,
+      "unique_tasks": 80,
+      "unique_accuracy": 0.775,
+      "cost_usd": 0.044049,
+      "avg_cost_per_request_usd": 0.00044049,
+      "cost_per_correct_usd": 0.000551,
+      "latency_ms": {
+        "mean": 2880.0,
+        "p50": 318.3,
+        "p95": 12646.9,
+        "p99": 17220.3,
+        "total_s": 288.0
+      },
+      "by_category": {
+        "sentiment": {
+          "n": 40,
+          "correct": 35,
+          "accuracy": 0.875,
+          "avg_latency_ms": 168.8,
+          "total_cost_usd": 0.000307
+        },
+        "topic": {
+          "n": 30,
+          "correct": 20,
+          "accuracy": 0.6667,
+          "avg_latency_ms": 378.5,
+          "total_cost_usd": 0.001348
+        },
+        "math": {
+          "n": 30,
+          "correct": 25,
+          "accuracy": 0.8333,
+          "avg_latency_ms": 8996.4,
+          "total_cost_usd": 0.042394
+        }
+      },
+      "providers": {
+        "strong": 27,
+        "cheap": 53,
+        "cache": 20
+      },
+      "cache_hits": 20,
+      "fallbacks": 0,
+      "errors": 0,
+      "avg_completion_tokens": 49.3
+    }
+  },
+  "accuracy_ci_95": {
+    "always_strong": [
+      0.76,
+      0.9
+    ],
+    "always_cheap": [
+      0.6,
+      0.78
+    ],
+    "routed": [
+      0.74,
+      0.89
+    ],
+    "routed_cache": [
+      0.72,
+      0.87
+    ]
+  },
+  "workload": {
+    "num_requests": 100,
+    "unique_tasks": 80,
+    "repeat_tasks": 20
+  },
+  "accuracy_diff_routed_vs_always_cheap": {
+    "point": 0.13,
+    "lo": 0.06,
+    "hi": 0.2
+  },
+  "accuracy_diff_routed_vs_always_strong": {
+    "point": -0.01,
+    "lo": -0.06,
+    "hi": 0.04
+  },
+  "meta": {
+    "num_requests": 100,
+    "unique_tasks": 80,
+    "num_repeats": 20,
+    "seed": 42,
+    "finished_at": "2026-12-19T10:03:43Z",
+    "urls": {
+      "always_strong": "http://127.0.0.1:8011/v1",
+      "always_cheap": "http://127.0.0.1:8012/v1",
+      "routed": "http://127.0.0.1:8013/v1",
+      "routed_cache": "http://127.0.0.1:8014/v1"
+    }
+  }
+}

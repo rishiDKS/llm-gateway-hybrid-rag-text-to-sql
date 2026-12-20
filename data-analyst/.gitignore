@@ -1,0 +1,41 @@
+# Local environments / build caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+
+# Runtime artifacts, databases and logs
+artifacts/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.log
+*.tmp
+*.part
+results/**/*.tmp
+results/**/*.part
+
+# Downloaded / raw / cache data (data/eval_subset*.json* are tracked)
+data/raw/
+data/cache/
+
+# Secrets / local config overrides
+.env
+.env.*
+.streamlit/secrets.toml
+*.local
+configs/*.local.yaml
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
