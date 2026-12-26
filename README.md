@@ -1,5 +1,7 @@
 # Three-project AI platform: LLM gateway, hybrid RAG, text-to-SQL analyst
 
+[![CI](https://github.com/rishiDKS/llm-gateway-hybrid-rag-text-to-sql/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rishiDKS/llm-gateway-hybrid-rag-text-to-sql/actions/workflows/ci.yml)
+
 This folder is the **shared-package variant**: one workspace Git repository holding three independently runnable project folders plus a separate shared package (`shared/`, distribution `platform-shared`). The projects compose strictly over **HTTP**:
 
 | # | Project | Role | Stack |
