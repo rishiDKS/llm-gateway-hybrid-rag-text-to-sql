@@ -187,7 +187,7 @@ Each project folder keeps its own README, `.gitignore`, config, `src/` (project 
 
 ### One workspace repository, three project folders and a separate shared package
 
-`shared-workspace/` is **one Git repository** on `main` (no remotes configured, nothing pushed). The sibling `../independent/` folder is the other layout variant: three self-contained repos with `platform_shared` vendored inside each. In this folder:
+`shared-workspace/` is **one Git repository** on `main`, published at [`rishiDKS/llm-gateway-hybrid-rag-text-to-sql`](https://github.com/rishiDKS/llm-gateway-hybrid-rag-text-to-sql). The sibling `../independent/` folder is a separate local layout variant (not part of this repository): three self-contained repos with `platform_shared` vendored inside each. In this folder:
 
 | Path | Use | Needed at runtime? |
 |---|---|---|
